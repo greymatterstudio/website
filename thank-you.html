@@ -15,40 +15,38 @@
   <script src="https://fast.wistia.com/assets/external/E-v1.js" async></script>
   <link rel="preconnect" href="https://fast.wistia.com">
   <script>
-    tailwind.config = { theme: { extend: { colors: { black: '#0a0a0a' } } } };
+    tailwind.config = { theme: { extend: { colors: { black: '#1A1A1A', white: '#F4F1EC' } } } };
   </script>
   <style>
     :root {
-      --color-black: #0a0a0a;
-      --color-white: #fff;
-      --color-dark: #0a0a0a;
-      --color-gray: #404040;
-      --color-light-gray: #e5e5e5;
-      --color-lighter-gray: #fafafa;
-      --color-medium-gray: #737373;
+      --color-black: #1A1A1A;
+      --color-white: #F4F1EC;
+      --color-dark: #1A1A1A;
+      --color-gray: #3A3734;
+      --color-light-gray: #DDD7CD;
+      --color-lighter-gray: #EDE9E2;
+      --color-medium-gray: #6B6661;
     }
     body {
       font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
       -webkit-font-smoothing: antialiased;
-      color: #0a0a0a;
-      background: #fff;
+      color: #1A1A1A;
+      background: #F4F1EC;
     }
     .gradient-multi {
-      background: linear-gradient(90deg, #4F46E5, #7C3AED, #DB2777, #F59E0B, #10B981);
+      background: #6B1F1F;
     }
     .gradient-text-rainbow {
-      background: linear-gradient(90deg, #4F46E5, #7C3AED, #DB2777, #F59E0B, #10B981);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+      color: #6B1F1F;
     }
+    .bg-black .gradient-text-rainbow { color: #C08A84; }
     .card-light-subtle {
-      background: #fafafa;
-      border: 1px solid #e5e5e5;
+      background: #EDE9E2;
+      border: 1px solid #DDD7CD;
     }
-    .text-muted { color: #737373; }
-    .nav-link { color: #404040; font-size: 13px; }
-    .nav-link:hover { color: #0a0a0a; }
+    .text-muted { color: #6B6661; }
+    .nav-link { color: #3A3734; font-size: 13px; }
+    .nav-link:hover { color: #1A1A1A; }
     .section-pad { padding: 80px 0; }
     @media (max-width: 767px) {
       .section-pad { padding: 48px 0; }
@@ -58,26 +56,26 @@
     .bento-cs {
       position: relative;
       overflow: hidden;
-      border: 1px solid rgba(0,0,0,0.07);
-      background: white;
+      border: 1px solid rgba(26,26,26,0.07);
+      background: #FAF8F4;
       border-radius: 16px;
       transition: transform 0.3s ease, box-shadow 0.3s ease;
       will-change: transform;
     }
     .bento-cs:hover {
       transform: translateY(-3px);
-      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      box-shadow: 0 8px 24px rgba(26,26,26,0.08);
     }
     .bento-cs .bento-dots {
       position: absolute; inset: 0; pointer-events: none;
-      background-image: radial-gradient(circle at center, rgba(0,0,0,0.025) 1px, transparent 1px);
+      background-image: radial-gradient(circle at center, rgba(26,26,26,0.025) 1px, transparent 1px);
       background-size: 2px 2px;
       opacity: 0; transition: opacity 0.3s;
     }
     .bento-cs:hover .bento-dots { opacity: 1; }
     .bento-cs .bento-shine {
       position: absolute; inset: 0; z-index: 0; border-radius: 16px; pointer-events: none;
-      background: linear-gradient(135deg, transparent 0%, rgba(200,200,200,0.15) 50%, transparent 100%);
+      background: linear-gradient(135deg, transparent 0%, rgba(138,133,128,0.15) 50%, transparent 100%);
       opacity: 0; transition: opacity 0.3s;
     }
     .bento-cs:hover .bento-shine { opacity: 1; }
@@ -86,15 +84,15 @@
 <body>
 
 <!-- =========== NAVIGATION =========== -->
-<nav class="sticky top-0 z-50 bg-white border-b border-[#e5e5e5]">
+<nav class="sticky top-0 z-50 bg-white border-b border-[#DDD7CD]">
   <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-14">
     <div class="flex items-center gap-8">
       <a href="index.html" class="flex items-center gap-2.5">
-        <span class="font-bold text-sm tracking-tight text-black">Grey Matter Studio</span>
+        <img src="/Our%20branding/gms-logo-charcoal.png" alt="Grey Matter Studio" class="h-6 w-auto">
       </a>
     </div>
     <div class="flex items-center gap-3">
-      <a href="index.html" class="text-sm text-[#404040] hover:text-black">Back to Home</a>
+      <a href="index.html" class="text-sm text-[#3A3734] hover:text-black">Back to Home</a>
     </div>
   </div>
 </nav>
@@ -103,12 +101,12 @@
 <section class="bg-white pt-16 pb-4">
   <div class="max-w-2xl mx-auto px-6 text-center">
     <h1 class="text-3xl md:text-5xl font-bold leading-tight tracking-tight text-black mb-5">
-      You're Booked.<br>Here's What to Do <span class="text-[#7C3AED]">Next</span>.
+      You're Booked.<br>Here's What to Do <span class="text-[#6B1F1F]">Next</span>.
     </h1>
-    <p class="text-lg text-[#737373] max-w-lg mx-auto empty:hidden mb-8" id="call-detail-text"></p>
+    <p class="text-lg text-[#6B6661] max-w-lg mx-auto empty:hidden mb-8" id="call-detail-text"></p>
     <h2 class="text-xl md:text-2xl font-bold text-black mb-4">Please Watch This Video - It's Important</h2>
     <!-- Placeholder: replace wistia_async_XXXXXXXXXX with the real Wistia media ID once this video is recorded and uploaded -->
-    <div class="bg-[#fafafa] border border-[#e5e5e5] rounded-2xl overflow-hidden shadow-sm p-2 max-w-xl mx-auto mb-4">
+    <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl overflow-hidden shadow-sm p-2 max-w-xl mx-auto mb-4">
       <div class="rounded-xl overflow-hidden" style="position:relative;padding-bottom:56.25%;">
         <div class="wistia_embed wistia_async_XXXXXXXXXX videoFoam=true" style="position:absolute;inset:0;width:100%;height:100%;">&nbsp;</div>
       </div>
@@ -137,14 +135,14 @@
 <section class="bg-white section-pad" style="padding-top:24px; padding-bottom:24px;">
   <div class="max-w-5xl mx-auto px-6">
     <div class="text-center mb-12">
-      <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">Before Your Call</div>
+      <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">Before Your Call</div>
       <h2 class="text-2xl md:text-4xl font-bold leading-tight mb-4">Quick Answers Before Your Call</h2>
-      <p class="text-[#737373] max-w-lg mx-auto text-sm md:text-base">Short videos answering the questions we hear most often — so you come prepared and confident.</p>
+      <p class="text-[#6B6661] max-w-lg mx-auto text-sm md:text-base">Short videos answering the questions we hear most often — so you come prepared and confident.</p>
     </div>
     <!-- Each Wistia embed's wistia_async_XXXXXXXXXX ID needs swapping in once the video is recorded and uploaded -->
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
       <div>
-        <div class="bg-[#fafafa] border border-[#e5e5e5] rounded-2xl overflow-hidden shadow-sm p-2">
+        <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl overflow-hidden shadow-sm p-2">
           <div class="rounded-xl overflow-hidden" style="position:relative;padding-bottom:56.25%;">
             <div class="wistia_embed wistia_async_XXXXXXXXXX videoFoam=true" style="position:absolute;inset:0;width:100%;height:100%;">&nbsp;</div>
           </div>
@@ -152,7 +150,7 @@
         <h3 class="text-base font-semibold text-black mt-4">"What does it cost?"</h3>
       </div>
       <div>
-        <div class="bg-[#fafafa] border border-[#e5e5e5] rounded-2xl overflow-hidden shadow-sm p-2">
+        <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl overflow-hidden shadow-sm p-2">
           <div class="rounded-xl overflow-hidden" style="position:relative;padding-bottom:56.25%;">
             <div class="wistia_embed wistia_async_XXXXXXXXXX videoFoam=true" style="position:absolute;inset:0;width:100%;height:100%;">&nbsp;</div>
           </div>
@@ -160,7 +158,7 @@
         <h3 class="text-base font-semibold text-black mt-4">"What makes Grey Matter Studio different?"</h3>
       </div>
       <div>
-        <div class="bg-[#fafafa] border border-[#e5e5e5] rounded-2xl overflow-hidden shadow-sm p-2">
+        <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl overflow-hidden shadow-sm p-2">
           <div class="rounded-xl overflow-hidden" style="position:relative;padding-bottom:56.25%;">
             <div class="wistia_embed wistia_async_XXXXXXXXXX videoFoam=true" style="position:absolute;inset:0;width:100%;height:100%;">&nbsp;</div>
           </div>
@@ -168,7 +166,7 @@
         <h3 class="text-base font-semibold text-black mt-4">"Will this work for my specific niche?"</h3>
       </div>
       <div>
-        <div class="bg-[#fafafa] border border-[#e5e5e5] rounded-2xl overflow-hidden shadow-sm p-2">
+        <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl overflow-hidden shadow-sm p-2">
           <div class="rounded-xl overflow-hidden" style="position:relative;padding-bottom:56.25%;">
             <div class="wistia_embed wistia_async_XXXXXXXXXX videoFoam=true" style="position:absolute;inset:0;width:100%;height:100%;">&nbsp;</div>
           </div>
@@ -176,7 +174,7 @@
         <h3 class="text-base font-semibold text-black mt-4">"Is now the right time for me to do this?"</h3>
       </div>
       <div>
-        <div class="bg-[#fafafa] border border-[#e5e5e5] rounded-2xl overflow-hidden shadow-sm p-2">
+        <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl overflow-hidden shadow-sm p-2">
           <div class="rounded-xl overflow-hidden" style="position:relative;padding-bottom:56.25%;">
             <div class="wistia_embed wistia_async_XXXXXXXXXX videoFoam=true" style="position:absolute;inset:0;width:100%;height:100%;">&nbsp;</div>
           </div>
@@ -184,7 +182,7 @@
         <h3 class="text-base font-semibold text-black mt-4">"How much time will this take?"</h3>
       </div>
       <div>
-        <div class="bg-[#fafafa] border border-[#e5e5e5] rounded-2xl overflow-hidden shadow-sm p-2">
+        <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl overflow-hidden shadow-sm p-2">
           <div class="rounded-xl overflow-hidden" style="position:relative;padding-bottom:56.25%;">
             <div class="wistia_embed wistia_async_XXXXXXXXXX videoFoam=true" style="position:absolute;inset:0;width:100%;height:100%;">&nbsp;</div>
           </div>
@@ -199,7 +197,7 @@
 <section class="bg-white section-pad" style="padding-top:24px;">
   <div class="max-w-5xl mx-auto px-6">
     <div class="text-center mb-12">
-      <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">Case Studies</div>
+      <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">Case Studies</div>
       <h2 class="text-2xl md:text-4xl font-bold leading-tight">Results we've driven for our clients</h2>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -212,10 +210,10 @@
         </div>
         <div class="p-5 relative">
           <div class="font-semibold text-[15px] text-black tracking-tight mb-3">Justin Waller</div>
-          <ul class="space-y-1.5 text-xs text-[#525252]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>$250K+ cash collected from content</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>IG views 4K → 200K avg (with multiple 1M+ reels)</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>IG followers 80K → 180K+</li>
+          <ul class="space-y-1.5 text-xs text-[#4D4945]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>$250K+ cash collected from content</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>IG views 4K → 200K avg (with multiple 1M+ reels)</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>IG followers 80K → 180K+</li>
           </ul>
         </div>
       </div>
@@ -228,10 +226,10 @@
         </div>
         <div class="p-5 relative">
           <div class="font-semibold text-[15px] text-black tracking-tight mb-3">Shayna Terese Taylor</div>
-          <ul class="space-y-1.5 text-xs text-[#525252]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>Inactive 1K subs → 78K+ subs</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>3.4M+ views in 12 months</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>$14K in view revenue (not from high-ticket sales)</li>
+          <ul class="space-y-1.5 text-xs text-[#4D4945]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>Inactive 1K subs → 78K+ subs</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>3.4M+ views in 12 months</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>$14K in view revenue (not from high-ticket sales)</li>
           </ul>
         </div>
       </div>
@@ -244,10 +242,10 @@
         </div>
         <div class="p-5 relative">
           <div class="font-semibold text-[15px] text-black tracking-tight mb-3">Zedan Mutlu</div>
-          <ul class="space-y-1.5 text-xs text-[#525252]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>Main channel: 10K → 108K+ subs in a year</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>Second channel: 0 → 9.7K subs in 25 videos</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>$40K cash from one video</li>
+          <ul class="space-y-1.5 text-xs text-[#4D4945]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>Main channel: 10K → 108K+ subs in a year</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>Second channel: 0 → 9.7K subs in 25 videos</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>$40K cash from one video</li>
           </ul>
         </div>
       </div>
@@ -260,9 +258,9 @@
         </div>
         <div class="p-5 relative">
           <div class="font-semibold text-[15px] text-black tracking-tight mb-3">Timon Kriek</div>
-          <ul class="space-y-1.5 text-xs text-[#525252]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>4 videos → 5K+ new subscribers</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>Two videos massively outperformed: one 37x, one 11x</li>
+          <ul class="space-y-1.5 text-xs text-[#4D4945]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>4 videos → 5K+ new subscribers</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>Two videos massively outperformed: one 37x, one 11x</li>
           </ul>
         </div>
       </div>
@@ -275,9 +273,9 @@
         </div>
         <div class="p-5 relative">
           <div class="font-semibold text-[15px] text-black tracking-tight mb-3">Jaidyn Stagner</div>
-          <ul class="space-y-1.5 text-xs text-[#525252]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>Became the #1 realtor in Lubbock, TX</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>$100K+ generated from real estate deals via a dialed-in IG + YouTube content strategy</li>
+          <ul class="space-y-1.5 text-xs text-[#4D4945]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>Became the #1 realtor in Lubbock, TX</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>$100K+ generated from real estate deals via a dialed-in IG + YouTube content strategy</li>
           </ul>
         </div>
       </div>
@@ -290,8 +288,8 @@
         </div>
         <div class="p-5 relative">
           <div class="font-semibold text-[15px] text-black tracking-tight mb-3">Adam Figueroa</div>
-          <ul class="space-y-1.5 text-xs text-[#525252]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>One free course video, 2,900 views. 7 booked calls, $8K upfront and $7K recurring. $15K in total</li>
+          <ul class="space-y-1.5 text-xs text-[#4D4945]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>One free course video, 2,900 views. 7 booked calls, $8K upfront and $7K recurring. $15K in total</li>
           </ul>
         </div>
       </div>
@@ -301,17 +299,17 @@
 
 
 <!-- =========== FOOTER =========== -->
-<footer class="bg-[#0a0a0a] border-t border-[#ffffff1a] py-10">
+<footer class="bg-[#1A1A1A] border-t border-[#F4F1EC1a] py-10">
   <div class="max-w-5xl mx-auto px-6">
     <div class="flex items-center gap-2 mb-4">
-      <div class="font-bold text-white text-sm">Grey Matter Studio</div>
+      <img src="/Our%20branding/gms-logo-cream.png" alt="Grey Matter Studio" class="h-5 w-auto">
     </div>
-    <div class="border-t border-[#ffffff1a] pt-6 flex items-center justify-between flex-wrap gap-4">
-      <span class="text-[#737373] text-xs">© 2026 Grey Matter Studio. All rights reserved.</span>
+    <div class="border-t border-[#F4F1EC1a] pt-6 flex items-center justify-between flex-wrap gap-4">
+      <span class="text-[#6B6661] text-xs">© 2026 Grey Matter Studio. All rights reserved.</span>
       <div class="flex gap-4">
-        <a href="https://www.youtube.com/@jackrobertsbiz" target="_blank" class="text-[#737373] text-xs hover:text-white">YouTube</a>
-        <a href="https://www.instagram.com/jackrobertsbiz/" target="_blank" class="text-[#737373] text-xs hover:text-white">Instagram</a>
-        <a href="https://uk.linkedin.com/in/jack-robertsbiz" target="_blank" class="text-[#737373] text-xs hover:text-white">LinkedIn</a>
+        <a href="https://www.youtube.com/@jackrobertsbiz" target="_blank" class="text-[#6B6661] text-xs hover:text-white">YouTube</a>
+        <a href="https://www.instagram.com/jackrobertsbiz/" target="_blank" class="text-[#6B6661] text-xs hover:text-white">Instagram</a>
+        <a href="https://uk.linkedin.com/in/jack-robertsbiz" target="_blank" class="text-[#6B6661] text-xs hover:text-white">LinkedIn</a>
       </div>
     </div>
   </div>

@@ -120,72 +120,70 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { theme: { extend: { colors: { black: '#0a0a0a' } } } };
+    tailwind.config = { theme: { extend: { colors: { black: '#1A1A1A', white: '#F4F1EC' } } } };
   </script>
   <script src="https://fast.wistia.com/player.js" async></script>
   <script src="https://fast.wistia.com/assets/external/E-v1.js" async></script>
   <link rel="preconnect" href="https://fast.wistia.com">
   <style>
     :root {
-      --color-black: #0a0a0a;
-      --color-white: #fff;
-      --color-dark: #0a0a0a;
-      --color-gray: #404040;
-      --color-light-gray: #e5e5e5;
-      --color-lighter-gray: #fafafa;
-      --color-medium-gray: #737373;
+      --color-black: #1A1A1A;
+      --color-white: #F4F1EC;
+      --color-dark: #1A1A1A;
+      --color-gray: #3A3734;
+      --color-light-gray: #DDD7CD;
+      --color-lighter-gray: #EDE9E2;
+      --color-medium-gray: #6B6661;
     }
     body {
       font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
       -webkit-font-smoothing: antialiased;
-      color: #0a0a0a;
-      background: #fff;
+      color: #1A1A1A;
+      background: #F4F1EC;
     }
     .gradient-multi {
-      background: linear-gradient(90deg, #4F46E5, #7C3AED, #DB2777, #F59E0B, #10B981);
+      background: #6B1F1F;
     }
     .gradient-text-rainbow {
-      background: linear-gradient(90deg, #4F46E5, #7C3AED, #DB2777, #F59E0B, #10B981);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+      color: #6B1F1F;
     }
+    .bg-black .gradient-text-rainbow { color: #C08A84; }
     .gradient-blue-purple {
-      background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 50%, #EC4899 100%);
+      background: #6B1F1F;
     }
     .card-dark {
-      background: #0a0a0a;
-      border: 1px solid #ffffff1a;
+      background: #1A1A1A;
+      border: 1px solid #F4F1EC1a;
     }
     .card-dark-subtle {
-      background: #ffffff05;
-      border: 1px solid #ffffff1a;
+      background: #F4F1EC05;
+      border: 1px solid #F4F1EC1a;
     }
     .card-light {
-      background: #ffffff;
-      border: 1px solid #e5e5e5;
+      background: #FAF8F4;
+      border: 1px solid #DDD7CD;
     }
     .card-light-subtle {
-      background: #fafafa;
-      border: 1px solid #e5e5e5;
+      background: #EDE9E2;
+      border: 1px solid #DDD7CD;
     }
-    .text-muted { color: #737373; }
-    .text-muted-light { color: #ffffff9c; }
+    .text-muted { color: #6B6661; }
+    .text-muted-light { color: #F4F1EC9c; }
     .section-pad { padding: 80px 0; }
     @media (max-width: 767px) {
       .section-pad { padding: 48px 0; }
       .showcase-wrap { zoom: 0.5; }
       .ot-mobile-orbit { transform: scale(0.65); transform-origin: top center; margin-bottom: -140px; }
     }
-    .nav-link { color: #404040; font-size: 13px; }
-    .nav-link:hover { color: #7C3AED; }
+    .nav-link { color: #3A3734; font-size: 13px; }
+    .nav-link:hover { color: #6B1F1F; }
     .video-wrap {
       position: relative;
       padding-bottom: 56.25%;
       height: 0;
       overflow: hidden;
       border-radius: 12px;
-      background: #0f0f0f;
+      background: #232120;
     }
     .video-wrap iframe {
       position: absolute;
@@ -204,8 +202,8 @@
       z-index: 2;
       pointer-events: none;
     }
-    .logo-marquee::before { left: 0; background: linear-gradient(to right, #0a0a0a, transparent); }
-    .logo-marquee::after { right: 0; background: linear-gradient(to left, #0a0a0a, transparent); }
+    .logo-marquee::before { left: 0; background: linear-gradient(to right, #1A1A1A, transparent); }
+    .logo-marquee::after { right: 0; background: linear-gradient(to left, #1A1A1A, transparent); }
     .logo-track {
       display: flex;
       align-items: center;
@@ -233,13 +231,13 @@
       top: 50%; left: 50%;
       transform: translate(-50%, -50%);
       width: 60px; height: 60px;
-      background: rgba(0,0,0,0.75);
+      background: rgba(26,26,26,0.75);
       border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
       transition: background 0.2s, transform 0.2s;
       z-index: 1;
     }
-    .yt-thumb:hover .play-btn { background: rgba(220,38,38,0.9); transform: translate(-50%,-50%) scale(1.1); }
+    .yt-thumb:hover .play-btn { background: rgba(107,31,31,0.9); transform: translate(-50%,-50%) scale(1.1); }
     .play-btn svg { margin-left: 3px; }
 
     /* ===== GLOW CARD EFFECT ===== */
@@ -255,7 +253,7 @@
       padding: 1px;
       background: conic-gradient(
         from var(--glow-a) at 50% 50%,
-        #4F46E5, #7C3AED 25%, #DB2777 50%, #7C3AED 75%, #4F46E5
+        #6B1F1F, #8A8580 25%, #6B1F1F 50%, #8A8580 75%, #6B1F1F
       );
       -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
       -webkit-mask-composite: xor;
@@ -273,36 +271,36 @@
       position: absolute;
       width: 80px; height: 80px;
       border-radius: 50%;
-      background: white;
-      border: 2px solid #e5e5e5;
+      background: #FAF8F4;
+      border: 2px solid #DDD7CD;
       display: flex; flex-direction: column; align-items: center; justify-content: center;
       cursor: pointer;
       z-index: 2;
       transition: all 0.25s ease;
       text-align: center;
       padding: 4px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      box-shadow: 0 2px 8px rgba(26,26,26,0.06);
     }
     .orbit-node:hover, .orbit-node.active {
-      border-color: #7C3AED;
-      background: linear-gradient(135deg, #4F46E5, #7C3AED);
-      box-shadow: 0 0 24px rgba(124,58,237,0.4);
+      border-color: #6B1F1F;
+      background: #6B1F1F;
+      box-shadow: 0 0 24px rgba(107,31,31,0.4);
       transform: scale(1.1);
     }
     .orbit-num {
       font-weight: 700;
       font-size: 15px;
-      color: #4F46E5;
+      color: #6B1F1F;
       line-height: 1;
     }
-    .orbit-node:hover .orbit-num, .orbit-node.active .orbit-num { color: white; }
+    .orbit-node:hover .orbit-num, .orbit-node.active .orbit-num { color: #F4F1EC; }
     .orbit-lbl {
       font-size: 9px;
-      color: #737373;
+      color: #6B6661;
       line-height: 1.25;
       margin-top: 3px;
     }
-    .orbit-node:hover .orbit-lbl, .orbit-node.active .orbit-lbl { color: rgba(255,255,255,0.85); }
+    .orbit-node:hover .orbit-lbl, .orbit-node.active .orbit-lbl { color: rgba(244,241,236,0.85); }
     #orbit-panel {
       transition: all 0.3s ease;
       min-height: 100px;
@@ -314,8 +312,8 @@
       100% { transform: translate(-50%,-50%) scale(2.2); opacity: 0; }
     }
     @keyframes ot-pulse {
-      0%, 100% { opacity: 1; box-shadow: 0 0 30px rgba(168,85,247,0.5); }
-      50% { opacity: 0.75; box-shadow: 0 0 50px rgba(168,85,247,0.8); }
+      0%, 100% { opacity: 1; box-shadow: 0 0 30px rgba(107,31,31,0.5); }
+      50% { opacity: 0.75; box-shadow: 0 0 50px rgba(107,31,31,0.8); }
     }
     .ot-node {
       position: absolute;
@@ -328,51 +326,51 @@
       width: 40px; height: 40px;
       border-radius: 50%;
       background: black;
-      border: 2px solid rgba(255,255,255,0.4);
+      border: 2px solid rgba(244,241,236,0.4);
       display: flex; align-items: center; justify-content: center;
       transition: border-color 0.3s, box-shadow 0.3s;
       margin: 0 auto;
     }
     .ot-node:hover .ot-node-btn {
-      border-color: rgba(255,255,255,0.8);
-      box-shadow: 0 0 15px rgba(255,255,255,0.3);
+      border-color: rgba(244,241,236,0.8);
+      box-shadow: 0 0 15px rgba(244,241,236,0.3);
     }
     .ot-node-label {
       font-size: 10px;
       font-weight: 600;
-      color: rgba(255,255,255,0.6);
+      color: rgba(244,241,236,0.6);
       margin-top: 8px;
       white-space: nowrap;
       letter-spacing: 0.04em;
       line-height: 1.3;
       transition: color 0.3s;
     }
-    .ot-node:hover .ot-node-label { color: rgba(255,255,255,0.9); }
+    .ot-node:hover .ot-node-label { color: rgba(244,241,236,0.9); }
 
     /* ===== BENTO CASE STUDY CARDS ===== */
     .bento-cs {
       position: relative;
       overflow: hidden;
-      border: 1px solid rgba(0,0,0,0.07);
-      background: white;
+      border: 1px solid rgba(26,26,26,0.07);
+      background: #FAF8F4;
       border-radius: 16px;
       transition: transform 0.3s ease, box-shadow 0.3s ease;
       will-change: transform;
     }
     .bento-cs:hover {
       transform: translateY(-3px);
-      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      box-shadow: 0 8px 24px rgba(26,26,26,0.08);
     }
     .bento-cs .bento-dots {
       position: absolute; inset: 0; pointer-events: none;
-      background-image: radial-gradient(circle at center, rgba(0,0,0,0.025) 1px, transparent 1px);
+      background-image: radial-gradient(circle at center, rgba(26,26,26,0.025) 1px, transparent 1px);
       background-size: 2px 2px;
       opacity: 0; transition: opacity 0.3s;
     }
     .bento-cs:hover .bento-dots { opacity: 1; }
     .bento-cs .bento-shine {
       position: absolute; inset: 0; z-index: 0; border-radius: 16px; pointer-events: none;
-      background: linear-gradient(135deg, transparent 0%, rgba(200,200,200,0.15) 50%, transparent 100%);
+      background: linear-gradient(135deg, transparent 0%, rgba(138,133,128,0.15) 50%, transparent 100%);
       opacity: 0; transition: opacity 0.3s;
     }
     .bento-cs:hover .bento-shine { opacity: 1; }
@@ -380,13 +378,13 @@
     /* Placeholder analytics screenshot (swap for real screenshots later) */
     .ss-placeholder {
       aspect-ratio: 16/10;
-      background: #f0f0f0;
-      border: 1px dashed #d4d4d4;
+      background: #EDE9E2;
+      border: 1px dashed #C9C3B8;
       border-radius: 12px;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #a3a3a3;
+      color: #8A8580;
       font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 0.05em;
@@ -398,11 +396,11 @@
 <body>
 
 <!-- =========== NAVIGATION =========== -->
-<nav class="sticky top-0 z-50 bg-white border-b border-[#e5e5e5]">
+<nav class="sticky top-0 z-50 bg-white border-b border-[#DDD7CD]">
   <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-14">
     <div class="flex items-center gap-8">
       <a href="#" class="flex items-center gap-2.5">
-        <span class="font-bold text-sm tracking-tight text-black">Grey Matter Studio</span>
+        <img src="/Our%20branding/gms-logo-charcoal.png" alt="Grey Matter Studio" class="h-6 w-auto">
       </a>
       <div class="hidden md:flex items-center gap-6">
         <a href="#case-studies" class="nav-link">Case Studies</a>
@@ -410,17 +408,17 @@
       </div>
     </div>
     <div class="flex items-center gap-3">
-      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-[#7C3AED] text-white text-sm px-4 py-2 rounded-full hover:bg-[#6D28D9]">Book a Call</a>
+      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-[#6B1F1F] text-white text-sm px-4 py-2 rounded-full hover:bg-[#561818]">Book a Call</a>
       <button id="mobile-menu-btn" class="md:hidden w-8 h-8 flex items-center justify-center" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
         <svg class="w-5 h-5 text-black" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
     </div>
   </div>
   <!-- Mobile menu -->
-  <div id="mobile-menu" class="hidden md:hidden border-t border-[#e5e5e5] bg-white px-6 pb-4 pt-2">
+  <div id="mobile-menu" class="hidden md:hidden border-t border-[#DDD7CD] bg-white px-6 pb-4 pt-2">
     <div class="flex flex-col gap-3">
-      <a href="#case-studies" class="text-sm text-[#404040] py-1" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Case Studies</a>
-      <a href="#our-work" class="text-sm text-[#404040] py-1" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Our Work</a>
+      <a href="#case-studies" class="text-sm text-[#3A3734] py-1" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Case Studies</a>
+      <a href="#our-work" class="text-sm text-[#3A3734] py-1" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Our Work</a>
     </div>
   </div>
 </nav>
@@ -428,38 +426,38 @@
 <!-- =========== HERO SECTION =========== -->
 <section class="bg-white pt-10 pb-4">
   <div class="max-w-4xl mx-auto px-6 text-center">
-    <div class="inline-flex items-center gap-2 bg-[#fafafa] border border-[#e5e5e5] rounded-full px-3 py-1 mb-5">
-      <span class="w-2 h-2 rounded-full bg-[#7C3AED]"></span>
-      <span class="text-xs text-[#404040]">For founders and experts</span>
+    <div class="inline-flex items-center gap-2 bg-[#EDE9E2] border border-[#DDD7CD] rounded-full px-3 py-1 mb-5">
+      <span class="w-2 h-2 rounded-full bg-[#6B1F1F]"></span>
+      <span class="text-xs text-[#3A3734]">For founders and experts</span>
     </div>
     <h1 class="text-3xl md:text-6xl font-bold leading-tight tracking-tight text-black mb-5">
-      <span class="text-[#7C3AED]">$40K</span> in new sales from YouTube in 90&nbsp;days. Guaranteed.
+      <span class="text-[#6B1F1F]">$40K</span> in new sales from YouTube in 90&nbsp;days. <span class="text-[#6B1F1F]">Guaranteed.</span>
     </h1>
     <p class="text-xl md:text-3xl font-medium tracking-tight text-black max-w-4xl mx-auto mb-5">
       Miss it, and the next 3&nbsp;months are on&nbsp;us.
     </p>
-    <p class="text-lg text-[#737373] max-w-4xl mx-auto mb-7">
+    <p class="text-lg text-[#6B6661] max-w-4xl mx-auto mb-7">
       We handle ideation, scripting, editing, thumbnails, SEO, tracking and posting. You show up and talk for two hours a month.
     </p>
   </div>
 
   <!-- Wistia VSL Embed -->
   <div class="max-w-4xl mx-auto px-6 mt-7" id="vsl">
-    <div class="bg-[#fafafa] border border-[#e5e5e5] rounded-2xl overflow-hidden shadow-sm p-2">
+    <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl overflow-hidden shadow-sm p-2">
       <div class="rounded-xl overflow-hidden" style="position:relative;padding-bottom:56.25%;">
-        <div class="wistia_embed wistia_async_x2vsvfq1x2 videoFoam=true" style="position:absolute;inset:0;width:100%;height:100%;">&nbsp;</div>
+        <div class="wistia_embed wistia_async_x2vsvfq1x2 videoFoam=true playerColor=6B1F1F" style="position:absolute;inset:0;width:100%;height:100%;">&nbsp;</div>
       </div>
     </div>
     <div class="flex flex-col items-center mt-8 mb-4">
-      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-[#7C3AED] text-white px-10 py-5 rounded-full text-lg font-semibold hover:bg-[#6D28D9] shadow-sm">BOOK A CALL</a>
-      <p style="margin-top:20px; font-size:14px; line-height:1.6; color:#737373; background:#fafafa; border:1px solid #e5e5e5; padding:12px 22px; border-radius:999px; max-width:460px; text-align:center;">For founders and experts with a proven $3K+ offer. See <a href="/guarantee" style="color:#0a0a0a; text-decoration:underline;">guarantee terms</a>.</p>
+      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-[#6B1F1F] text-white px-10 py-5 rounded-full text-lg font-semibold hover:bg-[#561818] shadow-sm">BOOK A CALL</a>
+      <p style="margin-top:20px; font-size:14px; line-height:1.6; color:#6B6661; background:#EDE9E2; border:1px solid #DDD7CD; padding:12px 22px; border-radius:999px; max-width:460px; text-align:center;">For founders and experts with a proven $3K+ offer. See <a href="/guarantee" style="color:#1A1A1A; text-decoration:underline;">guarantee terms</a>.</p>
     </div>
   </div>
 </section>
 
 <!-- =========== CLIENT LOGOS =========== -->
-<section class="bg-[#0a0a0a] py-14">
-  <p class="text-xs text-[#525252] uppercase tracking-widest text-center mb-8">Real Estate · Coaching · Wellness · Sales · Trades · Finance</p>
+<section class="bg-[#1A1A1A] py-14">
+  <p class="text-xs text-[#4D4945] uppercase tracking-widest text-center mb-8">Real Estate · Coaching · Wellness · Sales · Trades · Finance</p>
   <div class="logo-marquee">
     <div class="logo-track">
       <img src="Logos%20%5C/sean%20logo.png" alt="Sean Alexander" class="h-8 object-contain flex-shrink-0" style="max-width:110px">
@@ -498,34 +496,34 @@
 <!-- =========== DOES THIS ACTUALLY WORK — ZEDAN MUTLU =========== -->
 <section class="bg-white section-pad">
   <div class="max-w-3xl mx-auto px-6 text-center">
-    <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">Real Results</div>
+    <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">Real Results</div>
     <h2 class="text-2xl md:text-4xl font-bold leading-tight mb-4">Here's The Proof</h2>
-    <p class="text-[#525252] text-sm md:text-base leading-relaxed max-w-xl mx-auto mb-10">
+    <p class="text-[#4D4945] text-sm md:text-base leading-relaxed max-w-xl mx-auto mb-10">
       <strong class="text-black">Take Zedan Mutlu.</strong> We helped him go from 10K to 108K subscribers in a year, and he pulled in $40K from one video.
     </p>
     <div class="grid grid-cols-3 gap-4 max-w-xl mx-auto mb-10">
       <div class="card-light-subtle rounded-2xl p-5">
-        <div class="text-xs text-[#737373] uppercase tracking-widest mb-2">Before</div>
+        <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-2">Before</div>
         <div class="text-2xl font-black text-black">10K</div>
-        <div class="text-xs text-[#737373] mt-1">Subscribers</div>
+        <div class="text-xs text-[#6B6661] mt-1">Subscribers</div>
       </div>
       <div class="card-light-subtle rounded-2xl p-5">
-        <div class="text-xs text-[#737373] uppercase tracking-widest mb-2">After 1 Year</div>
+        <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-2">After 1 Year</div>
         <div class="text-2xl font-black gradient-text-rainbow">108K+</div>
-        <div class="text-xs text-[#737373] mt-1">Subscribers</div>
+        <div class="text-xs text-[#6B6661] mt-1">Subscribers</div>
       </div>
       <div class="card-light-subtle rounded-2xl p-5">
-        <div class="text-xs text-[#737373] uppercase tracking-widest mb-2">One Video</div>
+        <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-2">One Video</div>
         <div class="text-2xl font-black gradient-text-rainbow">$40K</div>
-        <div class="text-xs text-[#737373] mt-1">Cash Collected</div>
+        <div class="text-xs text-[#6B6661] mt-1">Cash Collected</div>
       </div>
     </div>
-    <div class="border border-[#e5e5e5] rounded-2xl overflow-hidden max-w-xl mx-auto mb-8">
+    <div class="border border-[#DDD7CD] rounded-2xl overflow-hidden max-w-xl mx-auto mb-8">
       <div class="video-wrap">
-        <wistia-player media-id="gu9lqrd8oz" aspect="16/9" style="position:absolute;inset:0;width:100%;height:100%;"></wistia-player>
-        <div class="absolute top-3 left-3 z-10 inline-flex items-center gap-2 bg-[#fafafa] border border-[#e5e5e5] rounded-full px-3 py-1" style="pointer-events:none;">
-          <span class="w-2 h-2 rounded-full bg-green-500"></span>
-          <span class="text-xs text-[#404040]">Client Interview</span>
+        <wistia-player media-id="gu9lqrd8oz" aspect="16/9" player-color="6B1F1F" style="position:absolute;inset:0;width:100%;height:100%;"></wistia-player>
+        <div class="absolute top-3 left-3 z-10 inline-flex items-center gap-2 bg-[#EDE9E2] border border-[#DDD7CD] rounded-full px-3 py-1" style="pointer-events:none;">
+          <span class="w-2 h-2 rounded-full bg-[#6B1F1F]"></span>
+          <span class="text-xs text-[#3A3734]">Client Interview</span>
         </div>
       </div>
       <div class="p-4 text-left">
@@ -534,86 +532,86 @@
     </div>
     <div class="card-light-subtle rounded-2xl p-5 max-w-xl mx-auto mb-6 text-left">
       <img src="case%20studies/zedan/Zedan%2023k%20funnel.png" alt="Zedan Mutlu funnel stats — 271 sales, $23,256 revenue" class="w-full rounded-xl mb-3">
-      <p class="text-sm text-[#525252]">271 Skool sales — <strong class="text-black">$23K revenue</strong> from the funnel, plus another $17K in high-ticket upsells. $40K total from one video.</p>
+      <p class="text-sm text-[#4D4945]">271 Skool sales — <strong class="text-black">$23K revenue</strong> from the funnel, plus another $17K in high-ticket upsells. $40K total from one video.</p>
     </div>
     <div class="card-light-subtle rounded-2xl p-5 max-w-xl mx-auto mb-10 text-left">
       <div class="relative">
         <img src="case%20studies/zedan/Zedan%20message.png" alt="Zedan Mutlu message to Grey Matter Studio" class="w-full rounded-xl">
-        <div class="absolute top-3 right-3 inline-flex items-center gap-2 bg-[#fafafa] border border-[#e5e5e5] rounded-full px-3 py-1">
-          <span class="w-2 h-2 rounded-full bg-green-500"></span>
-          <span class="text-xs text-[#404040]">From Zedan Himself</span>
+        <div class="absolute top-3 right-3 inline-flex items-center gap-2 bg-[#EDE9E2] border border-[#DDD7CD] rounded-full px-3 py-1">
+          <span class="w-2 h-2 rounded-full bg-[#6B1F1F]"></span>
+          <span class="text-xs text-[#3A3734]">From Zedan Himself</span>
         </div>
       </div>
     </div>
-    <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-black text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-[#0a0a0a]">Book a Free Strategy Call</a>
+    <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-black text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-[#1A1A1A]">Book a Free Strategy Call</a>
   </div>
 </section>
 
 <!-- =========== FEATURED CLIENT — SHAYNA TERESE TAYLOR =========== -->
-<section class="bg-[#fafafa] border-t border-[#e5e5e5] section-pad">
+<section class="bg-[#EDE9E2] border-t border-[#DDD7CD] section-pad">
   <div class="max-w-3xl mx-auto px-6 text-center">
-    <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">Featured Client</div>
+    <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">Featured Client</div>
     <h2 class="text-2xl md:text-4xl font-bold leading-tight mb-6">From Inactive To <span class="gradient-text-rainbow">78K+ Subscribers</span></h2>
     <img src="case%20studies/shayna/shayna%20pic.png" alt="Shayna Terese Taylor" class="w-56 h-56 rounded-full object-cover mx-auto mb-10" style="object-position: center 30%;">
     <div class="grid grid-cols-3 gap-4 max-w-xl mx-auto mb-10">
-      <div class="bg-white border border-[#e5e5e5] rounded-2xl p-5">
-        <div class="text-xs text-[#737373] uppercase tracking-widest mb-2">Before</div>
+      <div class="bg-white border border-[#DDD7CD] rounded-2xl p-5">
+        <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-2">Before</div>
         <div class="text-2xl font-black text-black">1K</div>
-        <div class="text-xs text-[#737373] mt-1">Inactive Subscribers</div>
+        <div class="text-xs text-[#6B6661] mt-1">Inactive Subscribers</div>
       </div>
-      <div class="bg-white border border-[#e5e5e5] rounded-2xl p-5">
-        <div class="text-xs text-[#737373] uppercase tracking-widest mb-2">Today</div>
+      <div class="bg-white border border-[#DDD7CD] rounded-2xl p-5">
+        <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-2">Today</div>
         <div class="text-2xl font-black gradient-text-rainbow">78K+</div>
-        <div class="text-xs text-[#737373] mt-1">Subscribers</div>
+        <div class="text-xs text-[#6B6661] mt-1">Subscribers</div>
       </div>
-      <div class="bg-white border border-[#e5e5e5] rounded-2xl p-5">
-        <div class="text-xs text-[#737373] uppercase tracking-widest mb-2">In 12 Months</div>
+      <div class="bg-white border border-[#DDD7CD] rounded-2xl p-5">
+        <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-2">In 12 Months</div>
         <div class="text-2xl font-black gradient-text-rainbow">3.4M</div>
-        <div class="text-xs text-[#737373] mt-1">Views</div>
+        <div class="text-xs text-[#6B6661] mt-1">Views</div>
       </div>
     </div>
     <div class="mb-10">
-      <div class="text-xs text-[#737373] uppercase tracking-widest mb-4">Her Top-Performing Videos</div>
+      <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-4">Her Top-Performing Videos</div>
       <div class="grid grid-cols-1 gap-6 max-w-xl mx-auto">
         <div>
-          <img src="case%20studies/shayna/Shayna%20outlier%201.png" alt="Shayna Terese Taylor video analytics — 701.8K views" class="w-full rounded-xl border border-[#e5e5e5]">
+          <img src="case%20studies/shayna/Shayna%20outlier%201.png" alt="Shayna Terese Taylor video analytics — 701.8K views" class="w-full rounded-xl border border-[#DDD7CD]">
         </div>
         <div>
-          <img src="case%20studies/shayna/Shayna%20outlier%202.png" alt="Shayna Terese Taylor video analytics — 644.7K views" class="w-full rounded-xl border border-[#e5e5e5]">
+          <img src="case%20studies/shayna/Shayna%20outlier%202.png" alt="Shayna Terese Taylor video analytics — 644.7K views" class="w-full rounded-xl border border-[#DDD7CD]">
         </div>
         <div>
-          <img src="case%20studies/shayna/Shayna%20outlier%203.png" alt="Shayna Terese Taylor video analytics — 221.3K views" class="w-full rounded-xl border border-[#e5e5e5]">
+          <img src="case%20studies/shayna/Shayna%20outlier%203.png" alt="Shayna Terese Taylor video analytics — 221.3K views" class="w-full rounded-xl border border-[#DDD7CD]">
         </div>
       </div>
     </div>
     <div class="mb-10">
-      <div class="inline-flex items-center gap-2 bg-[#fafafa] border border-[#e5e5e5] rounded-full px-3 py-1 mb-6">
-        <span class="w-2 h-2 rounded-full bg-green-500"></span>
-        <span class="text-xs text-[#404040]">Videos Built To Rank</span>
+      <div class="inline-flex items-center gap-2 bg-[#EDE9E2] border border-[#DDD7CD] rounded-full px-3 py-1 mb-6">
+        <span class="w-2 h-2 rounded-full bg-[#6B1F1F]"></span>
+        <span class="text-xs text-[#3A3734]">Videos Built To Rank</span>
       </div>
       <div class="grid grid-cols-1 gap-6 max-w-xl mx-auto">
         <div>
-          <img src="case%20studies/shayna/SEO%20analytics%201.png" alt="Shayna Terese Taylor SEO keyword rankings — matcha latte" class="w-full rounded-xl border border-[#e5e5e5]">
+          <img src="case%20studies/shayna/SEO%20analytics%201.png" alt="Shayna Terese Taylor SEO keyword rankings — matcha latte" class="w-full rounded-xl border border-[#DDD7CD]">
         </div>
         <div>
-          <img src="case%20studies/shayna/SEO%20analytics%202.png" alt="Shayna Terese Taylor SEO keyword rankings — Mediterranean diet" class="w-full rounded-xl border border-[#e5e5e5]">
+          <img src="case%20studies/shayna/SEO%20analytics%202.png" alt="Shayna Terese Taylor SEO keyword rankings — Mediterranean diet" class="w-full rounded-xl border border-[#DDD7CD]">
         </div>
         <div>
-          <img src="case%20studies/shayna/SEO%20analytics%203.png" alt="Shayna Terese Taylor SEO keyword rankings — what I eat in a day" class="w-full rounded-xl border border-[#e5e5e5]">
+          <img src="case%20studies/shayna/SEO%20analytics%203.png" alt="Shayna Terese Taylor SEO keyword rankings — what I eat in a day" class="w-full rounded-xl border border-[#DDD7CD]">
         </div>
       </div>
     </div>
-    <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-black text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-[#0a0a0a]">Book a Free Strategy Call</a>
+    <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-black text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-[#1A1A1A]">Book a Free Strategy Call</a>
   </div>
 </section>
 
 <!-- =========== WORKS EVEN FROM ZERO =========== -->
-<section class="bg-white border-t border-[#e5e5e5] section-pad">
+<section class="bg-white border-t border-[#DDD7CD] section-pad">
   <div class="max-w-4xl mx-auto px-6">
     <div class="text-center mb-12">
-      <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">Starting From Zero</div>
+      <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">Starting From Zero</div>
       <h2 class="text-2xl md:text-4xl font-bold leading-tight mb-4">No Existing Audience?<br>Still Works.</h2>
-      <p class="text-[#737373] max-w-lg mx-auto text-sm md:text-base">Small view count. Right viewers. That is the whole game.</p>
+      <p class="text-[#6B6661] max-w-lg mx-auto text-sm md:text-base">Small view count. Right viewers. That is the whole game.</p>
     </div>
     <div class="grid grid-cols-1 gap-6 max-w-2xl mx-auto">
       <!-- Adam Figueroa -->
@@ -625,19 +623,19 @@
         </div>
         <div class="p-6 relative">
           <div class="font-semibold text-[15px] text-black tracking-tight mb-1">Adam Figueroa</div>
-          <p class="text-[#525252] text-sm leading-relaxed mb-4">One free course video, only 2,900 views. It brought in 7 booked calls, $8K upfront and $7K in recurring revenue. $15K in total.</p>
+          <p class="text-[#4D4945] text-sm leading-relaxed mb-4">One free course video, only 2,900 views. It brought in 7 booked calls, $8K upfront and $7K in recurring revenue. $15K in total.</p>
           <div class="grid grid-cols-3 gap-2 text-center">
             <div class="card-light-subtle rounded-xl p-3">
               <div class="text-lg font-black text-black">2.9K</div>
-              <div class="text-[10px] text-[#737373] uppercase tracking-wide">Views</div>
+              <div class="text-[10px] text-[#6B6661] uppercase tracking-wide">Views</div>
             </div>
             <div class="card-light-subtle rounded-xl p-3">
               <div class="text-lg font-black text-black">7</div>
-              <div class="text-[10px] text-[#737373] uppercase tracking-wide">Calls Booked</div>
+              <div class="text-[10px] text-[#6B6661] uppercase tracking-wide">Calls Booked</div>
             </div>
             <div class="card-light-subtle rounded-xl p-3">
               <div class="text-lg font-black gradient-text-rainbow">$15K</div>
-              <div class="text-[10px] text-[#737373] uppercase tracking-wide">Revenue</div>
+              <div class="text-[10px] text-[#6B6661] uppercase tracking-wide">Revenue</div>
             </div>
           </div>
           <img src="case%20studies/adam%20figueroa/7%20booked%20calls.jpeg" alt="Adam Figueroa message confirming booked calls and revenue" class="w-full rounded-xl mt-4">
@@ -652,19 +650,19 @@
             <img src="case%20studies/zedan/Zedan%20Mutlu.jpeg" alt="Zedan Mutlu — Second Channel" class="w-32 h-32 rounded-full object-cover mx-auto mb-3" style="object-position: center 20%;">
             <div class="font-semibold text-[15px] text-black tracking-tight">Zedan Mutlu — Second Channel</div>
           </div>
-          <p class="text-[#525252] text-sm leading-relaxed mb-4">Zedan launched a personal brand channel from scratch.<br>25 videos in, he's at almost 10K subscribers.</p>
+          <p class="text-[#4D4945] text-sm leading-relaxed mb-4">Zedan launched a personal brand channel from scratch.<br>25 videos in, he's at almost 10K subscribers.</p>
           <div class="grid grid-cols-3 gap-2 text-center mb-5">
             <div class="card-light-subtle rounded-xl p-3">
               <div class="text-lg font-black text-black">25</div>
-              <div class="text-[10px] text-[#737373] uppercase tracking-wide">Videos</div>
+              <div class="text-[10px] text-[#6B6661] uppercase tracking-wide">Videos</div>
             </div>
             <div class="card-light-subtle rounded-xl p-3">
               <div class="text-lg font-black text-black">9.7K</div>
-              <div class="text-[10px] text-[#737373] uppercase tracking-wide">Subscribers</div>
+              <div class="text-[10px] text-[#6B6661] uppercase tracking-wide">Subscribers</div>
             </div>
             <div class="card-light-subtle rounded-xl p-3">
               <div class="text-lg font-black gradient-text-rainbow">68K</div>
-              <div class="text-[10px] text-[#737373] uppercase tracking-wide">Third Video Pulled In 68K Views</div>
+              <div class="text-[10px] text-[#6B6661] uppercase tracking-wide">Third Video Pulled In 68K Views</div>
             </div>
           </div>
           <img src="case%20studies/zedan/Zizn%20channel%20outliers.png" alt="Zedan Mutlu's second channel (Zizn) outlier videos" class="w-full rounded-xl">
@@ -675,10 +673,10 @@
 </section>
 
 <!-- =========== CASE STUDY RESULTS =========== -->
-<section class="bg-[#fafafa] border-t border-[#e5e5e5] section-pad">
+<section class="bg-[#EDE9E2] border-t border-[#DDD7CD] section-pad">
   <div class="max-w-5xl mx-auto px-6">
     <div class="text-center mb-12">
-      <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">Case Studies</div>
+      <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">Case Studies</div>
       <h2 class="text-2xl md:text-4xl font-bold leading-tight mb-4">Results we've driven<br>for our clients</h2>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -691,10 +689,10 @@
         </div>
         <div class="p-5 relative">
           <div class="font-semibold text-[15px] text-black tracking-tight mb-3">Justin Waller</div>
-          <ul class="space-y-1.5 text-xs text-[#525252]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>$250K+ cash collected from content</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>IG views 4K → 200K avg (with multiple 1M+ reels)</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>IG followers 80K → 180K+</li>
+          <ul class="space-y-1.5 text-xs text-[#4D4945]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>$250K+ cash collected from content</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>IG views 4K → 200K avg (with multiple 1M+ reels)</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>IG followers 80K → 180K+</li>
           </ul>
         </div>
       </div>
@@ -707,9 +705,9 @@
         </div>
         <div class="p-5 relative">
           <div class="font-semibold text-[15px] text-black tracking-tight mb-3">Timon Kriek</div>
-          <ul class="space-y-1.5 text-xs text-[#525252]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>4 videos → 5K+ new subscribers</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>Two videos massively outperformed: one 37x, one 11x</li>
+          <ul class="space-y-1.5 text-xs text-[#4D4945]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>4 videos → 5K+ new subscribers</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>Two videos massively outperformed: one 37x, one 11x</li>
           </ul>
         </div>
       </div>
@@ -722,9 +720,9 @@
         </div>
         <div class="p-5 relative">
           <div class="font-semibold text-[15px] text-black tracking-tight mb-3">Jaidyn Stagner</div>
-          <ul class="space-y-1.5 text-xs text-[#525252]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>Became the #1 realtor in Lubbock, TX</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>$100K+ generated from real estate deals via a dialed-in IG + YouTube content strategy</li>
+          <ul class="space-y-1.5 text-xs text-[#4D4945]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>Became the #1 realtor in Lubbock, TX</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>$100K+ generated from real estate deals via a dialed-in IG + YouTube content strategy</li>
           </ul>
         </div>
       </div>
@@ -738,77 +736,71 @@
     <div class="text-center mb-14">
       <h2 class="text-2xl md:text-4xl font-bold text-black leading-tight mb-4">Built for experts who are done with<br>being invisible on YouTube</h2>
     </div>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+    <div class="grid grid-cols-1 gap-4 md:grid-flow-col md:grid-rows-[auto_auto] md:auto-cols-fr">
       <!-- Column 1: YouTube Authority System + Strategy & Research -->
-      <div class="flex flex-col gap-4">
-        <div class="card-light rounded-2xl p-6 pb-12 glow-card flex-1">
-          <div class="w-12 h-12 rounded-xl bg-[#fafafa] border border-[#e5e5e5] flex items-center justify-center mb-4">
+        <div class="card-light rounded-2xl p-6 pb-12 glow-card">
+          <div class="w-12 h-12 rounded-xl bg-[#EDE9E2] border border-[#DDD7CD] flex items-center justify-center mb-4">
             <svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
           </div>
           <h3 class="text-black font-semibold text-base mb-2">YouTube Authority System</h3>
-          <p class="text-[#737373] text-sm leading-relaxed">Your channel does the convincing before anyone speaks to you. The people who reach out already know your method, your results and how you work.</p>
+          <p class="text-[#6B6661] text-sm leading-relaxed">Your channel does the convincing before anyone speaks to you. The people who reach out already know your method, your results and how you work.</p>
         </div>
-        <div class="card-light-subtle rounded-2xl p-6 pb-12 glow-card flex-1">
-          <div class="w-12 h-12 rounded-xl bg-[#fafafa] border border-[#e5e5e5] flex items-center justify-center mb-4">
+        <div class="card-light rounded-2xl p-6 pb-12 glow-card">
+          <div class="w-12 h-12 rounded-xl bg-[#EDE9E2] border border-[#DDD7CD] flex items-center justify-center mb-4">
             <svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
           </div>
-          <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">Strategy & Research</div>
-          <ul class="space-y-2 text-sm text-[#525252]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>Channel audit & positioning</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>Voice extraction from existing content & coaching calls</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>Objection extraction from sales calls, month one and then every month</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>Messaging Bible + Marketing Plan</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>12 video ideas in month one, you pick the first four</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>4–8 fresh ideas every month after, from new outliers and new objections</li>
+          <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">Strategy & Research</div>
+          <ul class="space-y-2 text-sm text-[#4D4945]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>Channel audit & positioning</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>Voice extraction from existing content & coaching calls</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>Objection extraction from sales calls, month one and then every month</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>Messaging Bible + Marketing Plan</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>12 video ideas in month one, you pick the first four</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>4–8 fresh ideas every month after, from new outliers and new objections</li>
           </ul>
         </div>
-      </div>
       <!-- Column 2: Full Production Pipeline + Production -->
-      <div class="flex flex-col gap-4">
-        <div class="card-light rounded-2xl p-6 pb-12 glow-card flex-1">
-          <div class="w-12 h-12 rounded-xl bg-[#fafafa] border border-[#e5e5e5] flex items-center justify-center mb-4">
+        <div class="card-light rounded-2xl p-6 pb-12 glow-card">
+          <div class="w-12 h-12 rounded-xl bg-[#EDE9E2] border border-[#DDD7CD] flex items-center justify-center mb-4">
             <svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8z"/><rect width="14" height="12" x="2" y="6" rx="2" ry="2"/></svg>
           </div>
           <h3 class="text-black font-semibold text-base mb-2">Full Production Pipeline</h3>
-          <p class="text-[#737373] text-sm leading-relaxed">Scripts, editing, thumbnails, SEO and scheduling — our team handles everything. You just record.</p>
+          <p class="text-[#6B6661] text-sm leading-relaxed">Scripts, editing, thumbnails, SEO and scheduling — our team handles everything. You just record.</p>
         </div>
-        <div class="card-light-subtle rounded-2xl p-6 pb-12 glow-card flex-1">
-          <div class="w-12 h-12 rounded-xl bg-[#fafafa] border border-[#e5e5e5] flex items-center justify-center mb-4">
+        <div class="card-light rounded-2xl p-6 glow-card md:self-start">
+          <div class="w-12 h-12 rounded-xl bg-[#EDE9E2] border border-[#DDD7CD] flex items-center justify-center mb-4">
             <svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
           </div>
-          <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">Production</div>
-          <ul class="space-y-2 text-sm text-[#525252]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>Scripts × 4 per month</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>Professional video editing × 4 per month</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>Custom thumbnails</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>SEO-optimised titles & descriptions</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>Full guidance on filming best practices</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>Filming kit or videographer if you need one</li>
+          <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">Production</div>
+          <ul class="space-y-2 text-sm text-[#4D4945]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>Scripts × 4 per month</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>Professional video editing × 4 per month</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>Custom thumbnails</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>SEO-optimised titles & descriptions</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>Full guidance on filming best practices</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>Filming kit or videographer if you need one</li>
           </ul>
         </div>
-      </div>
       <!-- Column 3: Lead Generation Funnel + Growth & Publishing -->
-      <div class="flex flex-col gap-4">
-        <div class="card-light rounded-2xl p-6 pb-12 glow-card flex-1">
-          <div class="w-12 h-12 rounded-xl bg-[#fafafa] border border-[#e5e5e5] flex items-center justify-center mb-4">
+        <div class="card-light rounded-2xl p-6 pb-12 glow-card">
+          <div class="w-12 h-12 rounded-xl bg-[#EDE9E2] border border-[#DDD7CD] flex items-center justify-center mb-4">
             <svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
           </div>
           <h3 class="text-black font-semibold text-base mb-2">Publishing & Tracking</h3>
-          <p class="text-[#737373] text-sm leading-relaxed">Every video is built to put qualified buyers in your calendar, and we wire the tracking so you can see which one did it.</p>
+          <p class="text-[#6B6661] text-sm leading-relaxed">Every video is built to put qualified buyers in your calendar, and we wire the tracking so you can see which one did it.</p>
         </div>
-        <div class="card-light-subtle rounded-2xl p-6 pb-12 glow-card flex-1">
-          <div class="w-12 h-12 rounded-xl bg-[#fafafa] border border-[#e5e5e5] flex items-center justify-center mb-4">
+        <div class="card-light rounded-2xl p-6 glow-card md:self-start">
+          <div class="w-12 h-12 rounded-xl bg-[#EDE9E2] border border-[#DDD7CD] flex items-center justify-center mb-4">
             <svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
           </div>
-          <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">Growth & Publishing</div>
-          <ul class="space-y-2 text-sm text-[#525252]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>Upload & scheduling</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>Monthly metric tracking</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>Monthly performance review call</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#525252] inline-block flex-shrink-0 mt-1.5"></span>Onboarding call & DFY setup</li>
+          <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">Growth & Publishing</div>
+          <ul class="space-y-2 text-sm text-[#4D4945]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>Upload & scheduling</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>Monthly metric tracking</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>Monthly performance review call</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#4D4945] inline-block flex-shrink-0 mt-1.5"></span>Onboarding call & DFY setup</li>
           </ul>
         </div>
-      </div>
     </div>
   </div>
 </section>
@@ -816,9 +808,9 @@
 <!-- =========== RADIAL ORBITAL TIMELINE =========== -->
 <section id="orbital-section" class="bg-black relative overflow-hidden" style="padding:80px 0;">
   <div class="text-center mb-10 px-6">
-    <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">The Framework</div>
+    <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">The Framework</div>
     <h2 class="text-2xl md:text-4xl font-bold text-white leading-tight mb-4">The YouTube<br>Authority System</h2>
-    <p class="text-[#737373] max-w-lg mx-auto text-sm">Ten phases that turn your expertise into a compounding pipeline of pre-sold, qualified sales calls.</p>
+    <p class="text-[#6B6661] max-w-lg mx-auto text-sm">Ten phases that turn your expertise into a compounding pipeline of pre-sold, qualified sales calls.</p>
   </div>
 
   <!-- Orbital + side panel (all screens) -->
@@ -826,58 +818,58 @@
     <!-- Orbital canvas -->
     <div class="ot-mobile-orbit" style="position:relative;width:480px;height:480px;flex-shrink:0;">
       <!-- Orbit ring -->
-      <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:380px;height:380px;border-radius:50%;border:1px solid rgba(255,255,255,0.08);pointer-events:none;"></div>
+      <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:380px;height:380px;border-radius:50%;border:1px solid rgba(244,241,236,0.08);pointer-events:none;"></div>
       <!-- Center hub -->
       <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:10;pointer-events:none;">
-        <div style="position:absolute;top:50%;left:50%;width:80px;height:80px;border-radius:50%;border:1px solid rgba(255,255,255,0.18);animation:ot-ping 1.2s ease-in-out infinite;"></div>
-        <div style="position:absolute;top:50%;left:50%;width:96px;height:96px;border-radius:50%;border:1px solid rgba(255,255,255,0.09);animation:ot-ping 1.2s ease-in-out 0.6s infinite;"></div>
-        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#a855f7,#3b82f6,#14b8a6);display:flex;align-items:center;justify-content:center;animation:ot-pulse 2s ease-in-out infinite;box-shadow:0 0 35px rgba(168,85,247,0.55);">
-          <div style="width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,0.88);"></div>
+        <div style="position:absolute;top:50%;left:50%;width:80px;height:80px;border-radius:50%;border:1px solid rgba(244,241,236,0.18);animation:ot-ping 1.2s ease-in-out infinite;"></div>
+        <div style="position:absolute;top:50%;left:50%;width:96px;height:96px;border-radius:50%;border:1px solid rgba(244,241,236,0.09);animation:ot-ping 1.2s ease-in-out 0.6s infinite;"></div>
+        <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#8A2A2A,#6B1F1F,#3D1212);display:flex;align-items:center;justify-content:center;animation:ot-pulse 2s ease-in-out infinite;box-shadow:0 0 35px rgba(107,31,31,0.55);">
+          <div style="width:28px;height:28px;border-radius:50%;background:rgba(244,241,236,0.88);"></div>
         </div>
       </div>
       <!-- Nodes injected by JS -->
       <div id="ot-nodes" style="position:absolute;top:0;left:0;width:100%;height:100%;"></div>
     </div>
     <!-- Info panel -->
-    <div id="ot-panel" style="flex:1;max-width:300px;min-height:220px;padding:28px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.12);border-radius:16px;backdrop-filter:blur(16px);display:flex;align-items:center;justify-content:center;">
-      <p style="color:rgba(255,255,255,0.35);font-size:13px;text-align:center;line-height:1.7;">Select a phase to explore the YouTube Authority System</p>
+    <div id="ot-panel" style="flex:1;max-width:300px;min-height:220px;padding:28px;background:rgba(244,241,236,0.03);border:1px solid rgba(244,241,236,0.12);border-radius:16px;backdrop-filter:blur(16px);display:flex;align-items:center;justify-content:center;">
+      <p style="color:rgba(244,241,236,0.35);font-size:13px;text-align:center;line-height:1.7;">Select a phase to explore the YouTube Authority System</p>
     </div>
   </div>
 </section>
 
 <!-- =========== 90-DAY TIMELINE =========== -->
-<section class="bg-white section-pad border-t border-[#e5e5e5]" style="padding-bottom:32px;">
+<section class="bg-white section-pad border-t border-[#DDD7CD]" style="padding-bottom:32px;">
   <div class="max-w-3xl mx-auto px-6">
     <div class="text-center mb-12">
-      <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">What Happens Next</div>
+      <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">What Happens Next</div>
       <h2 class="text-2xl md:text-4xl font-bold leading-tight mb-4">Your First 90 Days</h2>
     </div>
     <div class="space-y-4">
-      <div class="bg-[#fafafa] border border-[#e5e5e5] rounded-2xl p-6">
+      <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl p-6">
         <div class="text-xs font-semibold text-white bg-black rounded-full px-3 py-1 inline-block mb-4">Phase 1 — Week 1</div>
         <h3 class="text-black font-semibold text-base mb-3">Install The Foundations</h3>
-        <ul class="space-y-2 text-sm text-[#737373]">
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Day 0 to 2: you sign and complete the onboarding form.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Day four: your Messaging Bible, Marketing Plan and twelve video ideas are presented on your onboarding call. You pick the first four. Don't like the plan? We refine it with you before anything gets filmed.</li>
+        <ul class="space-y-2 text-sm text-[#6B6661]">
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Day 0 to 2: you sign and complete the onboarding form.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Day four: your Messaging Bible, Marketing Plan and twelve video ideas are presented on your onboarding call. You pick the first four. Don't like the plan? We refine it with you before anything gets filmed.</li>
         </ul>
       </div>
-      <div class="bg-[#fafafa] border border-[#e5e5e5] rounded-2xl p-6">
+      <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl p-6">
         <div class="text-xs font-semibold text-white bg-black rounded-full px-3 py-1 inline-block mb-4">Phase 2 — Week 2</div>
         <h3 class="text-black font-semibold text-base mb-3">First Authority Video Live</h3>
-        <ul class="space-y-2 text-sm text-[#737373]">
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Within 24 hours of your call, you get your first script. Hook and outro word-for-word, body in detailed talking points.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Then you film. If a crew is coming, the date was booked at onboarding. If a kit is shipping, the mic and light go out ahead of the full build.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Within 4 to 5 days we edit, thumbnail, optimise for search and publish.</li>
+        <ul class="space-y-2 text-sm text-[#6B6661]">
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Within 24 hours of your call, you get your first script. Hook and outro word-for-word, body in detailed talking points.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Then you film. If a crew is coming, the date was booked at onboarding. If a kit is shipping, the mic and light go out ahead of the full build.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Within 4 to 5 days we edit, thumbnail, optimise for search and publish.</li>
         </ul>
         <p class="text-sm text-black font-semibold mt-4">Result: your first authority video is live within 14 days.</p>
       </div>
-      <div class="bg-[#fafafa] border border-[#e5e5e5] rounded-2xl p-6">
+      <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl p-6">
         <div class="text-xs font-semibold text-white bg-black rounded-full px-3 py-1 inline-block mb-4">Phase 3 — Weeks 3–12</div>
         <h3 class="text-black font-semibold text-base mb-3">Weekly Authority Engine</h3>
-        <ul class="space-y-2 text-sm text-[#737373]">
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Two hours of filming a month, or one day every couple of months if we are sending a crew.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>One new authority video live every week.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Thumbnails A/B tested after 48 hours of data, and topics refined based on what's actually driving calls.</li>
+        <ul class="space-y-2 text-sm text-[#6B6661]">
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Two hours of filming a month, or one day every couple of months if we are sending a crew.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>One new authority video live every week.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Thumbnails A/B tested after 48 hours of data, and topics refined based on what's actually driving calls.</li>
         </ul>
       </div>
     </div>
@@ -885,73 +877,73 @@
 </section>
 
 <!-- =========== YOU SHOW UP, WE HANDLE THE REST =========== -->
-<section class="bg-[#fafafa] border-t border-[#e5e5e5] section-pad">
+<section class="bg-[#EDE9E2] border-t border-[#DDD7CD] section-pad">
   <div class="max-w-4xl mx-auto px-6">
     <div class="text-center mb-12">
-      <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">Our Philosophy</div>
+      <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">Our Philosophy</div>
       <h2 class="text-2xl md:text-4xl font-bold leading-tight mb-4">You Show Up. We Handle The Rest.</h2>
-      <p class="text-[#737373] max-w-lg mx-auto text-sm md:text-base">Most founders already know YouTube works. The reason they never start is everything that sits between "I should do this" and hitting record.</p>
+      <p class="text-[#6B6661] max-w-lg mx-auto text-sm md:text-base">Most founders already know YouTube works. The reason they never start is everything that sits between "I should do this" and hitting record.</p>
     </div>
     <div class="flex flex-wrap justify-center gap-4">
-      <div class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] bg-white border border-[#e5e5e5] rounded-2xl p-6 glow-card">
-        <div class="w-12 h-12 rounded-xl bg-[#fafafa] border border-[#e5e5e5] flex items-center justify-center mb-4">
+      <div class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] bg-white border border-[#DDD7CD] rounded-2xl p-6 glow-card">
+        <div class="w-12 h-12 rounded-xl bg-[#EDE9E2] border border-[#DDD7CD] flex items-center justify-center mb-4">
           <svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.5.4.9 1 1 1.7v1.1c0 .3.2.5.5.5h5c.3 0 .5-.2.5-.5v-1.1c.1-.7.5-1.3 1-1.7A7 7 0 0 0 12 2Z"/></svg>
         </div>
         <h3 class="text-black font-semibold text-base mb-2">Nothing To Guess</h3>
-        <p class="text-[#737373] text-sm leading-relaxed">Ideas do not come from a brainstorm. They come from formats already proven to get watched in your space, plus what we have seen work across every client channel we have run.</p>
+        <p class="text-[#6B6661] text-sm leading-relaxed">Ideas do not come from a brainstorm. They come from formats already proven to get watched in your space, plus what we have seen work across every client channel we have run.</p>
       </div>
-      <div class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] bg-white border border-[#e5e5e5] rounded-2xl p-6 glow-card">
-        <div class="w-12 h-12 rounded-xl bg-[#fafafa] border border-[#e5e5e5] flex items-center justify-center mb-4">
+      <div class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] bg-white border border-[#DDD7CD] rounded-2xl p-6 glow-card">
+        <div class="w-12 h-12 rounded-xl bg-[#EDE9E2] border border-[#DDD7CD] flex items-center justify-center mb-4">
           <svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
         </div>
         <h3 class="text-black font-semibold text-base mb-2">Nothing To Write</h3>
-        <p class="text-[#737373] text-sm leading-relaxed">Your hook and CTAs are written word for word, while the body is structured into detailed talking points. You always know exactly what to cover without sounding scripted or losing your natural voice.</p>
+        <p class="text-[#6B6661] text-sm leading-relaxed">Your hook and CTAs are written word for word, while the body is structured into detailed talking points. You always know exactly what to cover without sounding scripted or losing your natural voice.</p>
       </div>
-      <div class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] bg-white border border-[#e5e5e5] rounded-2xl p-6 glow-card">
-        <div class="w-12 h-12 rounded-xl bg-[#fafafa] border border-[#e5e5e5] flex items-center justify-center mb-4">
+      <div class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] bg-white border border-[#DDD7CD] rounded-2xl p-6 glow-card">
+        <div class="w-12 h-12 rounded-xl bg-[#EDE9E2] border border-[#DDD7CD] flex items-center justify-center mb-4">
           <svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
         </div>
         <h3 class="text-black font-semibold text-base mb-2">Nothing To Design</h3>
-        <p class="text-[#737373] text-sm leading-relaxed">Slides, on-screen visuals or supporting docs are built ahead of time — never scrambled together the night before.</p>
+        <p class="text-[#6B6661] text-sm leading-relaxed">Slides, on-screen visuals or supporting docs are built ahead of time — never scrambled together the night before.</p>
       </div>
-      <div class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] bg-white border border-[#e5e5e5] rounded-2xl p-6 glow-card">
-        <div class="w-12 h-12 rounded-xl bg-[#fafafa] border border-[#e5e5e5] flex items-center justify-center mb-4">
+      <div class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] bg-white border border-[#DDD7CD] rounded-2xl p-6 glow-card">
+        <div class="w-12 h-12 rounded-xl bg-[#EDE9E2] border border-[#DDD7CD] flex items-center justify-center mb-4">
           <svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
         </div>
         <h3 class="text-black font-semibold text-base mb-2">Nothing To Wait On</h3>
-        <p class="text-[#737373] text-sm leading-relaxed">Editing, thumbnails and scheduling move fast — you're never sitting on finished footage wondering when it'll go live.</p>
+        <p class="text-[#6B6661] text-sm leading-relaxed">Editing, thumbnails and scheduling move fast — you're never sitting on finished footage wondering when it'll go live.</p>
       </div>
-      <div class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] bg-white border border-[#e5e5e5] rounded-2xl p-6 glow-card">
-        <div class="w-12 h-12 rounded-xl bg-[#fafafa] border border-[#e5e5e5] flex items-center justify-center mb-4">
+      <div class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] bg-white border border-[#DDD7CD] rounded-2xl p-6 glow-card">
+        <div class="w-12 h-12 rounded-xl bg-[#EDE9E2] border border-[#DDD7CD] flex items-center justify-center mb-4">
           <svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
         </div>
         <h3 class="text-black font-semibold text-base mb-2">Nothing To Set Up</h3>
-        <p class="text-[#737373] text-sm leading-relaxed">Our filming guide shows you exactly how to set up. If you'd rather not deal with it at all, we can ship a configured kit or send a crew. No researching cameras and no lighting rabbit hole.</p>
+        <p class="text-[#6B6661] text-sm leading-relaxed">Our filming guide shows you exactly how to set up. If you'd rather not deal with it at all, we can ship a configured kit or send a crew. No researching cameras and no lighting rabbit hole.</p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- =========== GETTING YOU ON CAMERA =========== -->
-<section class="bg-white border-t border-[#e5e5e5] section-pad" style="padding-bottom:24px;">
+<section class="bg-white border-t border-[#DDD7CD] section-pad" style="padding-bottom:24px;">
   <div class="max-w-4xl mx-auto px-6">
     <div class="text-center mb-12">
-      <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">Getting You On Camera</div>
+      <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">Getting You On Camera</div>
       <h2 class="text-2xl md:text-4xl font-bold leading-tight mb-4">Filming holding you back? We'll sort it.</h2>
-      <p class="text-[#737373] max-w-lg mx-auto text-sm md:text-base">If you're happy filming yourself, you get our filming guide and best-practice walkthroughs, so your setup looks right from the first video.</p>
-      <p class="text-[#737373] max-w-lg mx-auto text-sm md:text-base mt-3">For some founders, filming is where everything stalls. Scripts are written, then three weeks go by because the camera never gets set up. If that's you, we can take it off your plate in one of two ways. We'll talk through which fits on the call.</p>
+      <p class="text-[#6B6661] max-w-lg mx-auto text-sm md:text-base">If you're happy filming yourself, you get our filming guide and best-practice walkthroughs, so your setup looks right from the first video.</p>
+      <p class="text-[#6B6661] max-w-lg mx-auto text-sm md:text-base mt-3">For some founders, filming is where everything stalls. Scripts are written, then three weeks go by because the camera never gets set up. If that's you, we can take it off your plate in one of two ways. We'll talk through which fits on the call.</p>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-      <div class="bg-[#fafafa] border border-[#e5e5e5] rounded-2xl p-6 glow-card">
+      <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl p-6 glow-card">
         <h3 class="text-black font-semibold text-base mb-2">We send you the crew</h3>
-        <p class="text-[#737373] text-sm leading-relaxed">A videographer comes to your office and sets up camera, lighting, sound and framing. You sit down and talk, and we shoot a batch in one day.</p>
+        <p class="text-[#6B6661] text-sm leading-relaxed">A videographer comes to your office and sets up camera, lighting, sound and framing. You sit down and talk, and we shoot a batch in one day.</p>
       </div>
-      <div class="bg-[#fafafa] border border-[#e5e5e5] rounded-2xl p-6 glow-card">
+      <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl p-6 glow-card">
         <h3 class="text-black font-semibold text-base mb-2">We send you the studio</h3>
-        <p class="text-[#737373] text-sm leading-relaxed">A full kit ships to your door, specced by us, so there is no guessing about what to buy. Pre-recorded walkthroughs show you exactly how to set it up, and if anything looks off we will get on a call and do it together. You keep our filming SOPs, so you learn to do it properly once and then you have got it.</p>
+        <p class="text-[#6B6661] text-sm leading-relaxed">A full kit ships to your door, specced by us, so there is no guessing about what to buy. Pre-recorded walkthroughs show you exactly how to set it up, and if anything looks off we will get on a call and do it together. You keep our filming SOPs, so you learn to do it properly once and then you have got it.</p>
       </div>
     </div>
-    <p class="text-[#737373] max-w-lg mx-auto text-sm md:text-base mt-8">Some of your videos are screen recordings. Demos, walkthroughs, teardowns. We set the software up with you and show you how to record them, so those take about five minutes of camera time and can be done whenever suits you.</p>
+    <p class="text-[#6B6661] max-w-lg mx-auto text-sm md:text-base mt-8">Some of your videos are screen recordings. Demos, walkthroughs, teardowns. We set the software up with you and show you how to record them, so those take about five minutes of camera time and can be done whenever suits you.</p>
   </div>
 </section>
 
@@ -960,84 +952,84 @@
 <section class="bg-white section-pad" id="case-studies" style="padding-top:32px;">
   <div class="max-w-5xl mx-auto px-6">
     <div class="text-center mb-12">
-      <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">Testimonials</div>
+      <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">Testimonials</div>
       <h2 class="text-2xl md:text-4xl font-bold leading-tight mb-4">Hear directly from our clients</h2>
     </div>
     <div class="grid grid-cols-1 gap-6 max-w-2xl mx-auto">
       <!-- Sean Alexander Testimonial -->
-      <div class="border border-[#e5e5e5] rounded-2xl overflow-hidden">
+      <div class="border border-[#DDD7CD] rounded-2xl overflow-hidden">
         <div class="video-wrap">
-          <wistia-player media-id="ktr6u2110h" aspect="16/9" style="position:absolute;inset:0;width:100%;height:100%;"></wistia-player>
+          <wistia-player media-id="ktr6u2110h" aspect="16/9" player-color="6B1F1F" style="position:absolute;inset:0;width:100%;height:100%;"></wistia-player>
         </div>
         <div class="p-5">
           <div class="mb-3">
             <div class="font-semibold text-sm text-black">Sean Alexander</div>
           </div>
-          <ul class="space-y-1 text-xs text-[#737373]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>Turned content from a "necessary evil" into a done‑for‑you system so I could stay focused on coaching.</li>
+          <ul class="space-y-1 text-xs text-[#6B6661]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>Turned content from a "necessary evil" into a done‑for‑you system so I could stay focused on coaching.</li>
           </ul>
         </div>
       </div>
       <!-- Timon Kriek Testimonial -->
-      <div class="border border-[#e5e5e5] rounded-2xl overflow-hidden">
+      <div class="border border-[#DDD7CD] rounded-2xl overflow-hidden">
         <div class="video-wrap">
-          <wistia-player media-id="z4739brcwe" aspect="16/9" style="position:absolute;inset:0;width:100%;height:100%;"></wistia-player>
+          <wistia-player media-id="z4739brcwe" aspect="16/9" player-color="6B1F1F" style="position:absolute;inset:0;width:100%;height:100%;"></wistia-player>
         </div>
         <div class="p-5">
           <div class="font-semibold text-sm text-black mb-3">Timon Kriek</div>
-          <ul class="space-y-1 text-xs text-[#737373]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>First 4 long‑form videos → 5,000 new subscribers.</li>
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>2 breakout videos at 37x and 11x the channel average.</li>
+          <ul class="space-y-1 text-xs text-[#6B6661]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>First 4 long‑form videos → 5,000 new subscribers.</li>
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>2 breakout videos at 37x and 11x the channel average.</li>
           </ul>
         </div>
       </div>
       <!-- Scott Throne Testimonial -->
-      <div class="border border-[#e5e5e5] rounded-2xl overflow-hidden">
+      <div class="border border-[#DDD7CD] rounded-2xl overflow-hidden">
         <div class="video-wrap">
-          <wistia-player media-id="jtgdjtczzc" aspect="16/9" style="position:absolute;inset:0;width:100%;height:100%;"></wistia-player>
+          <wistia-player media-id="jtgdjtczzc" aspect="16/9" player-color="6B1F1F" style="position:absolute;inset:0;width:100%;height:100%;"></wistia-player>
         </div>
         <div class="p-5">
           <div class="font-semibold text-sm text-black mb-3">Scott Throne</div>
-          <div class="text-xs text-[#737373] mb-3">Founder, Throne</div>
-          <ul class="space-y-1 text-xs text-[#737373]">
-            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-1.5"></span>We helped him create a phenomenal video for his Shark Tank pitch.</li>
+          <div class="text-xs text-[#6B6661] mb-3">Founder, Throne</div>
+          <ul class="space-y-1 text-xs text-[#6B6661]">
+            <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-1.5"></span>We helped him create a phenomenal video for his Shark Tank pitch.</li>
           </ul>
         </div>
       </div>
     </div>
     <div class="text-center mt-10">
-      <p class="text-sm text-[#737373] mb-4">Ready to see results like these?</p>
-      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-black text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-[#0a0a0a]">Book a Free Strategy Call</a>
+      <p class="text-sm text-[#6B6661] mb-4">Ready to see results like these?</p>
+      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-black text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-[#1A1A1A]">Book a Free Strategy Call</a>
     </div>
   </div>
 </section>
 
 <!-- =========== COLD LEAD VS WARM LEAD =========== -->
 <section class="bg-black section-pad relative overflow-hidden">
-  <div class="absolute inset-0 opacity-20" style="background: radial-gradient(ellipse at center, #4F46E5 0%, transparent 60%)"></div>
+  <div class="absolute inset-0 opacity-20" style="background: radial-gradient(ellipse at center, #6B1F1F 0%, transparent 60%)"></div>
   <div class="max-w-4xl mx-auto px-6 relative">
     <div class="text-center mb-12">
-      <div class="text-xs text-[#898989] uppercase tracking-widest mb-3">Why It Matters</div>
+      <div class="text-xs text-[#8A8580] uppercase tracking-widest mb-3">Why It Matters</div>
       <h2 class="text-2xl md:text-4xl font-bold text-white leading-tight mb-4">The Call Is Different When<br>They've Already Watched</h2>
-      <p class="text-[#898989] max-w-lg mx-auto text-sm md:text-base">Your channel does part of the selling before the call even starts. Prospects binge your videos, get their objections pre-handled, and show up ready to talk — not ready to be convinced.</p>
+      <p class="text-[#8A8580] max-w-lg mx-auto text-sm md:text-base">Your channel does part of the selling before the call even starts. Prospects binge your videos, get their objections pre-handled, and show up ready to talk — not ready to be convinced.</p>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-      <div class="bg-[#131313] border border-[#ffffff1a] rounded-2xl p-6">
-        <div class="text-xs text-[#898989] uppercase tracking-widest mb-4">Without Your Channel</div>
+      <div class="bg-[#232120] border border-[#F4F1EC1a] rounded-2xl p-6">
+        <div class="text-xs text-[#8A8580] uppercase tracking-widest mb-4">Without Your Channel</div>
         <ul class="space-y-3">
-          <li class="flex items-start gap-3"><span class="text-[#ef4444] flex-shrink-0 mt-0.5">✕</span><span class="text-sm text-[#ffffff9c]">Doesn't know if you're the real deal</span></li>
-          <li class="flex items-start gap-3"><span class="text-[#ef4444] flex-shrink-0 mt-0.5">✕</span><span class="text-sm text-[#ffffff9c]">You're starting the pitch from zero</span></li>
-          <li class="flex items-start gap-3"><span class="text-[#ef4444] flex-shrink-0 mt-0.5">✕</span><span class="text-sm text-[#ffffff9c]">Price is the only thing they can judge you on</span></li>
-          <li class="flex items-start gap-3"><span class="text-[#ef4444] flex-shrink-0 mt-0.5">✕</span><span class="text-sm text-[#ffffff9c]">Every objection surfaces live, on the call</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#8A8580] flex-shrink-0 mt-0.5">✕</span><span class="text-sm text-[#F4F1EC9c]">Doesn't know if you're the real deal</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#8A8580] flex-shrink-0 mt-0.5">✕</span><span class="text-sm text-[#F4F1EC9c]">You're starting the pitch from zero</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#8A8580] flex-shrink-0 mt-0.5">✕</span><span class="text-sm text-[#F4F1EC9c]">Price is the only thing they can judge you on</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#8A8580] flex-shrink-0 mt-0.5">✕</span><span class="text-sm text-[#F4F1EC9c]">Every objection surfaces live, on the call</span></li>
         </ul>
       </div>
-      <div class="bg-[#131313] border border-[#7C3AED] rounded-2xl p-6">
-        <div class="text-xs text-[#c4b5fd] uppercase tracking-widest mb-4">After They've Binged Your Channel</div>
+      <div class="bg-[#232120] border border-[#6B1F1F] rounded-2xl p-6">
+        <div class="text-xs text-[#C08A84] uppercase tracking-widest mb-4">After They've Binged Your Channel</div>
         <ul class="space-y-3">
-          <li class="flex items-start gap-3"><span class="text-green-400 flex-shrink-0 mt-0.5">✓</span><span class="text-sm text-white">Already knows your method and your results</span></li>
-          <li class="flex items-start gap-3"><span class="text-green-400 flex-shrink-0 mt-0.5">✓</span><span class="text-sm text-white">Objections got answered before they ever booked</span></li>
-          <li class="flex items-start gap-3"><span class="text-green-400 flex-shrink-0 mt-0.5">✓</span><span class="text-sm text-white">Shows up ready to talk numbers, wallet in hand</span></li>
-          <li class="flex items-start gap-3"><span class="text-green-400 flex-shrink-0 mt-0.5">✓</span><span class="text-sm text-white">The call is just confirming logistics</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#C08A84] flex-shrink-0 mt-0.5">✓</span><span class="text-sm text-white">Already knows your method and your results</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#C08A84] flex-shrink-0 mt-0.5">✓</span><span class="text-sm text-white">Objections got answered before they ever booked</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#C08A84] flex-shrink-0 mt-0.5">✓</span><span class="text-sm text-white">Shows up ready to talk numbers, wallet in hand</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#C08A84] flex-shrink-0 mt-0.5">✓</span><span class="text-sm text-white">The call is just confirming logistics</span></li>
         </ul>
       </div>
     </div>
@@ -1045,28 +1037,28 @@
 </section>
 
 <!-- =========== OUR EDITING WORK =========== -->
-<section class="bg-[#fafafa] border-t border-[#e5e5e5] section-pad" id="our-work">
+<section class="bg-[#EDE9E2] border-t border-[#DDD7CD] section-pad" id="our-work">
   <div class="max-w-5xl mx-auto px-6">
     <div class="flex items-center justify-between mb-8">
       <div>
-        <div class="text-xs text-[#737373] uppercase tracking-widest mb-2">Our Work</div>
+        <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-2">Our Work</div>
         <h2 class="text-2xl font-bold text-black">See what we produce</h2>
       </div>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      <div class="bg-white border border-[#e5e5e5] rounded-2xl overflow-hidden">
+      <div class="bg-white border border-[#DDD7CD] rounded-2xl overflow-hidden">
         <div class="video-wrap yt-thumb" onclick="loadYT(this,'vRWH17Y9hzk')">
           <img src="https://img.youtube.com/vi/vRWH17Y9hzk/maxresdefault.jpg" alt="Our Work 1">
           <div class="play-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg></div>
         </div>
       </div>
-      <div class="bg-white border border-[#e5e5e5] rounded-2xl overflow-hidden">
+      <div class="bg-white border border-[#DDD7CD] rounded-2xl overflow-hidden">
         <div class="video-wrap yt-thumb" onclick="loadYT(this,'GWOGyZJ1Ja0')">
           <img src="https://img.youtube.com/vi/GWOGyZJ1Ja0/maxresdefault.jpg" alt="Our Work 2">
           <div class="play-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg></div>
         </div>
       </div>
-      <div class="bg-white border border-[#e5e5e5] rounded-2xl overflow-hidden">
+      <div class="bg-white border border-[#DDD7CD] rounded-2xl overflow-hidden">
         <div class="video-wrap yt-thumb" onclick="loadYT(this,'dBPvcu5wTUE')">
           <img src="https://img.youtube.com/vi/dBPvcu5wTUE/maxresdefault.jpg" alt="Our Work 3">
           <div class="play-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg></div>
@@ -1074,36 +1066,36 @@
       </div>
     </div>
     <div class="text-center mt-10">
-      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-black text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-[#0a0a0a]">Book a Free Strategy Call</a>
+      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-black text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-[#1A1A1A]">Book a Free Strategy Call</a>
     </div>
   </div>
 </section>
 
 <!-- =========== TEAM =========== -->
-<section class="bg-[#fafafa] border-t border-[#e5e5e5] section-pad">
+<section class="bg-[#EDE9E2] border-t border-[#DDD7CD] section-pad">
   <div class="max-w-5xl mx-auto px-6">
     <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
       <div>
-        <div class="text-xs text-[#737373] uppercase tracking-widest mb-3">The Team</div>
+        <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">The Team</div>
         <div class="text-3xl md:text-5xl font-black text-black leading-none mb-4">Built for founders,<br>by experts.</div>
-        <p class="text-[#404040] text-sm leading-relaxed max-w-sm">We're a team of YouTube strategists obsessed with one thing: turning your expertise into a consistent pipeline of qualified, high-ticket sales calls.</p>
+        <p class="text-[#3A3734] text-sm leading-relaxed max-w-sm">We're a team of YouTube strategists obsessed with one thing: turning your expertise into a consistent pipeline of qualified, high-ticket sales calls.</p>
         <div class="mt-6">
-          <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-black text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-[#0a0a0a]">Talk to us →</a>
+          <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-black text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-[#1A1A1A]">Talk to us →</a>
         </div>
       </div>
       <div class="grid grid-cols-2 gap-4">
-        <div class="border border-[#e5e5e5] rounded-2xl overflow-hidden bg-white">
+        <div class="border border-[#DDD7CD] rounded-2xl overflow-hidden bg-white">
           <img src="profile%20pics/me.png" alt="Founder" class="w-full h-52 object-cover object-top">
           <div class="p-4">
             <div class="font-semibold text-sm text-black">Jack Roberts</div>
-            <div class="text-xs text-[#737373]">Founder & YouTube Strategist</div>
+            <div class="text-xs text-[#6B6661]">Founder & YouTube Strategist</div>
           </div>
         </div>
-        <div class="border border-[#e5e5e5] rounded-2xl overflow-hidden bg-white">
+        <div class="border border-[#DDD7CD] rounded-2xl overflow-hidden bg-white">
           <img src="profile%20pics/business%20partner.png" alt="Co-Founder" class="w-full h-52 object-cover object-top">
           <div class="p-4">
             <div class="font-semibold text-sm text-black">Leah Russell</div>
-            <div class="text-xs text-[#737373]">Co-Founder & Operations</div>
+            <div class="text-xs text-[#6B6661]">Co-Founder & Operations</div>
           </div>
         </div>
       </div>
@@ -1118,44 +1110,44 @@
       <h2 class="text-2xl md:text-4xl font-bold leading-tight mb-4">Frequently Asked Questions</h2>
     </div>
     <div class="space-y-4">
-      <div class="border border-[#e5e5e5] rounded-2xl p-6 glow-card">
+      <div class="border border-[#DDD7CD] rounded-2xl p-6 glow-card">
         <h3 class="font-semibold text-sm text-black mb-2">How quickly can I expect to see results?</h3>
-        <p class="text-sm text-[#737373] leading-relaxed">Day four you get your marketing plan and twelve video ideas. Day fourteen your first video is live, then one a week after that.</p>
-        <p class="text-sm text-[#737373] leading-relaxed mt-3">Beyond that, YouTube builds through the first quarter rather than spiking, and it is slower than ads. We will not pretend otherwise. The trade is that it keeps working after you stop paying for it. One client stopped uploading entirely and her channel still pulls 38K views a month.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed">Day four you get your marketing plan and twelve video ideas. Day fourteen your first video is live, then one a week after that.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed mt-3">Beyond that, YouTube builds through the first quarter rather than spiking, and it is slower than ads. We will not pretend otherwise. The trade is that it keeps working after you stop paying for it. One client stopped uploading entirely and her channel still pulls 38K views a month.</p>
       </div>
-      <div class="border border-[#e5e5e5] rounded-2xl p-6 glow-card">
+      <div class="border border-[#DDD7CD] rounded-2xl p-6 glow-card">
         <h3 class="font-semibold text-sm text-black mb-2">Is there a guarantee?</h3>
-        <p class="text-sm text-[#737373] leading-relaxed">Yes, for founders with a proven offer of $3K or more. If you're not at $40K in new sales from YouTube by day 90, the next 3 months are on us. Full terms are linked below.</p>
-        <p class="text-sm text-[#737373] leading-relaxed mt-3"><a href="/guarantee" class="text-black underline hover:text-[#7C3AED]">Read the full guarantee terms</a></p>
+        <p class="text-sm text-[#6B6661] leading-relaxed">Yes, for founders with a proven offer of $3K or more. If you're not at $40K in new sales from YouTube by day 90, the next 3 months are on us. Full terms are linked below.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed mt-3"><a href="/guarantee" class="text-black underline hover:text-[#6B1F1F]">Read the full guarantee terms</a></p>
       </div>
-      <div class="border border-[#e5e5e5] rounded-2xl p-6 glow-card">
+      <div class="border border-[#DDD7CD] rounded-2xl p-6 glow-card">
         <h3 class="font-semibold text-sm text-black mb-2">Do I need a large existing audience to get started?</h3>
-        <p class="text-sm text-[#737373] leading-relaxed">No. We build the system from scratch. Adam Figueroa booked 7 calls from a video with 2,900 views, because the right people watched it. We do only work with founders who have a proven offer.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed">No. We build the system from scratch. Adam Figueroa booked 7 calls from a video with 2,900 views, because the right people watched it. We do only work with founders who have a proven offer.</p>
       </div>
-      <div class="border border-[#e5e5e5] rounded-2xl p-6 glow-card">
+      <div class="border border-[#DDD7CD] rounded-2xl p-6 glow-card">
         <h3 class="font-semibold text-sm text-black mb-2">What does 'Done For You' actually mean?</h3>
-        <p class="text-sm text-[#737373] leading-relaxed">Strategy, scripts, editing, thumbnails, SEO, publishing and tracking are all ours. Your job is to turn up and talk.</p>
-        <p class="text-sm text-[#737373] leading-relaxed mt-3">If filming is the part that keeps stalling, we can ship you a studio kit with walkthroughs and our filming SOPs, or send a videographer to you. Either way, you sit down and talk and we handle the rest.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed">Strategy, scripts, editing, thumbnails, SEO, publishing and tracking are all ours. Your job is to turn up and talk.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed mt-3">If filming is the part that keeps stalling, we can ship you a studio kit with walkthroughs and our filming SOPs, or send a videographer to you. Either way, you sit down and talk and we handle the rest.</p>
       </div>
-      <div class="border border-[#e5e5e5] rounded-2xl p-6 glow-card">
+      <div class="border border-[#DDD7CD] rounded-2xl p-6 glow-card">
         <h3 class="font-semibold text-sm text-black mb-2">What niches do you specialise in?</h3>
-        <p class="text-sm text-[#737373] leading-relaxed">We work with expert-led businesses of all kinds — as long as you sell a high-ticket service or programme, we can build the system for you.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed">We work with expert-led businesses of all kinds — as long as you sell a high-ticket service or programme, we can build the system for you.</p>
       </div>
-      <div class="border border-[#e5e5e5] rounded-2xl p-6 glow-card">
+      <div class="border border-[#DDD7CD] rounded-2xl p-6 glow-card">
         <h3 class="font-semibold text-sm text-black mb-2">How is this different from hiring a video editor?</h3>
-        <p class="text-sm text-[#737373] leading-relaxed">We're not a video editing service — we're a YouTube authority agency. We build an entire lead generation system around your channel. An editor gives you a finished video. We give you a pipeline of qualified sales calls.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed">We're not a video editing service — we're a YouTube authority agency. We build an entire lead generation system around your channel. An editor gives you a finished video. We give you a pipeline of qualified sales calls.</p>
       </div>
-      <div class="border border-[#e5e5e5] rounded-2xl p-6 glow-card">
+      <div class="border border-[#DDD7CD] rounded-2xl p-6 glow-card">
         <h3 class="font-semibold text-sm text-black mb-2">How much of my time does this actually take?</h3>
-        <p class="text-sm text-[#737373] leading-relaxed">Two hours a month if you are filming yourself, plus approving scripts inside five working days. That is the list.</p>
-        <p class="text-sm text-[#737373] leading-relaxed mt-3">If we are sending a crew it works differently. One day every couple of months, and we shoot a batch. More hours in one go, fewer occasions, and you organise nothing.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed">Two hours a month if you are filming yourself, plus approving scripts inside five working days. That is the list.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed mt-3">If we are sending a crew it works differently. One day every couple of months, and we shoot a batch. More hours in one go, fewer occasions, and you organise nothing.</p>
       </div>
-      <div class="border border-[#e5e5e5] rounded-2xl p-6 glow-card">
+      <div class="border border-[#DDD7CD] rounded-2xl p-6 glow-card">
         <h3 class="font-semibold text-sm text-black mb-2">Why YouTube rather than ads or Instagram?</h3>
-        <p class="text-sm text-[#737373] leading-relaxed">Both, ideally. We do not tell anyone to turn their ads off.</p>
-        <p class="text-sm text-[#737373] leading-relaxed mt-3">A channel makes ads work better. Someone who has watched two of your videos is cheaper to convert than someone who has never heard of you, and retargeting a warm audience beats buying a cold one every time.</p>
-        <p class="text-sm text-[#737373] leading-relaxed mt-3">Instagram and YouTube do different jobs as well. Instagram is for reach, YouTube is for nurture. A reel gets you noticed, a twenty-minute video gets you trusted. Pushing your Instagram traffic to YouTube is one of the cheapest things you can do.</p>
-        <p class="text-sm text-[#737373] leading-relaxed mt-3">The one thing worth saying about Instagram on its own: it is not yours. Accounts get restricted, reach gets cut overnight, and plenty of businesses have watched a single algorithm change take most of their leads with it. YouTube is not immune to that either. The difference is that a searchable library keeps working while a feed resets every day, and running both means one bad month does not stop your business.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed">Both, ideally. We do not tell anyone to turn their ads off.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed mt-3">A channel makes ads work better. Someone who has watched two of your videos is cheaper to convert than someone who has never heard of you, and retargeting a warm audience beats buying a cold one every time.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed mt-3">Instagram and YouTube do different jobs as well. Instagram is for reach, YouTube is for nurture. A reel gets you noticed, a twenty-minute video gets you trusted. Pushing your Instagram traffic to YouTube is one of the cheapest things you can do.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed mt-3">The one thing worth saying about Instagram on its own: it is not yours. Accounts get restricted, reach gets cut overnight, and plenty of businesses have watched a single algorithm change take most of their leads with it. YouTube is not immune to that either. The difference is that a searchable library keeps working while a feed resets every day, and running both means one bad month does not stop your business.</p>
       </div>
     </div>
   </div>
@@ -1163,65 +1155,65 @@
 
 <!-- =========== FINAL CTA =========== -->
 <section class="bg-black section-pad relative overflow-hidden">
-  <div class="absolute inset-0" style="background: linear-gradient(135deg, rgba(79,70,229,0.15) 0%, rgba(219,39,119,0.1) 50%, rgba(245,158,11,0.15) 100%)"></div>
-  <div class="absolute top-1/2 left-1/4 -translate-y-1/2 w-64 h-64 rounded-full blur-3xl opacity-30" style="background: radial-gradient(circle, #4F46E5, transparent)"></div>
-  <div class="absolute top-1/2 right-1/4 -translate-y-1/2 w-64 h-64 rounded-full blur-3xl opacity-20" style="background: radial-gradient(circle, #EC4899, transparent)"></div>
-  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 rounded-full blur-3xl opacity-10" style="background: radial-gradient(circle, #F59E0B, transparent)"></div>
+  <div class="absolute inset-0" style="background: linear-gradient(135deg, rgba(107,31,31,0.25) 0%, rgba(107,31,31,0.08) 50%, rgba(138,133,128,0.12) 100%)"></div>
+  <div class="absolute top-1/2 left-1/4 -translate-y-1/2 w-64 h-64 rounded-full blur-3xl opacity-30" style="background: radial-gradient(circle, #6B1F1F, transparent)"></div>
+  <div class="absolute top-1/2 right-1/4 -translate-y-1/2 w-64 h-64 rounded-full blur-3xl opacity-20" style="background: radial-gradient(circle, #6B1F1F, transparent)"></div>
+  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 rounded-full blur-3xl opacity-10" style="background: radial-gradient(circle, #8A8580, transparent)"></div>
 
   <div class="max-w-4xl mx-auto px-6 text-center relative">
     <h2 class="text-3xl md:text-7xl font-black text-white leading-tight mb-6">
       Book Your <span class="gradient-text-rainbow">YouTube</span> Strategy Call
     </h2>
-    <p class="text-[#ffffff9c] text-lg max-w-xl mx-auto mb-10">
+    <p class="text-[#F4F1EC9c] text-lg max-w-xl mx-auto mb-10">
       Let's map out exactly how we'd install the YouTube Authority System in your business. You leave with a clear plan, and if you qualify, we'll walk you through the $40K guarantee.
     </p>
     <div class="flex items-center justify-center gap-4 flex-wrap">
       <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="gradient-multi text-white font-semibold px-8 py-3.5 rounded-full text-sm hover:opacity-90 transition">
         Book a Free Strategy Call
       </a>
-      <a href="#vsl" class="border border-[#ffffff40] text-white px-8 py-3.5 rounded-full text-sm hover:border-[#ffffff80] transition flex items-center gap-2">
+      <a href="#vsl" class="border border-[#F4F1EC40] text-white px-8 py-3.5 rounded-full text-sm hover:border-[#F4F1EC80] transition flex items-center gap-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
         See How the System Works
       </a>
     </div>
-    <p class="text-[#737373] text-xs mt-6">Free strategy call · Just clarity on your next steps</p>
+    <p class="text-[#6B6661] text-xs mt-6">Free strategy call · Just clarity on your next steps</p>
   </div>
 </section>
 
 <!-- =========== FOOTER =========== -->
-<footer class="bg-[#0a0a0a] border-t border-[#ffffff1a] py-10">
+<footer class="bg-[#1A1A1A] border-t border-[#F4F1EC1a] py-10">
   <div class="max-w-5xl mx-auto px-6">
     <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
       <div class="col-span-2 md:col-span-1">
         <div class="flex items-center gap-2 mb-2">
-          <div class="font-bold text-white text-sm">Grey Matter Studio</div>
+          <img src="/Our%20branding/gms-logo-cream.png" alt="Grey Matter Studio" class="h-5 w-auto">
         </div>
-        <p class="text-[#525252] text-xs leading-relaxed">YouTube Authority Agency<br>100% Done For You</p>
+        <p class="text-[#8A8580] text-xs leading-relaxed">YouTube Authority Agency<br>100% Done For You</p>
       </div>
       <div>
-        <div class="text-[#ffffff9c] text-xs font-semibold uppercase tracking-wider mb-3">Navigation</div>
+        <div class="text-[#F4F1EC9c] text-xs font-semibold uppercase tracking-wider mb-3">Navigation</div>
         <ul class="space-y-2">
-          <li><a href="#case-studies" class="text-[#737373] text-xs hover:text-white">Case Studies</a></li>
-          <li><a href="#our-work" class="text-[#737373] text-xs hover:text-white">Our Work</a></li>
+          <li><a href="#case-studies" class="text-[#6B6661] text-xs hover:text-white">Case Studies</a></li>
+          <li><a href="#our-work" class="text-[#6B6661] text-xs hover:text-white">Our Work</a></li>
         </ul>
       </div>
       <div>
-        <div class="text-[#ffffff9c] text-xs font-semibold uppercase tracking-wider mb-3">Get Started</div>
+        <div class="text-[#F4F1EC9c] text-xs font-semibold uppercase tracking-wider mb-3">Get Started</div>
         <ul class="space-y-2">
-          <li><a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="text-[#737373] text-xs hover:text-white">Book a Strategy Call</a></li>
-          <li><a href="#vsl" class="text-[#737373] text-xs hover:text-white">See How the System Works</a></li>
-          <li><a href="#case-studies" class="text-[#737373] text-xs hover:text-white">Client Interviews</a></li>
-          <li><a href="#our-work" class="text-[#737373] text-xs hover:text-white">See Our Work</a></li>
-          <li><a href="/guarantee" class="text-[#737373] text-xs hover:text-white">Guarantee terms</a></li>
+          <li><a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="text-[#6B6661] text-xs hover:text-white">Book a Strategy Call</a></li>
+          <li><a href="#vsl" class="text-[#6B6661] text-xs hover:text-white">See How the System Works</a></li>
+          <li><a href="#case-studies" class="text-[#6B6661] text-xs hover:text-white">Client Interviews</a></li>
+          <li><a href="#our-work" class="text-[#6B6661] text-xs hover:text-white">See Our Work</a></li>
+          <li><a href="/guarantee" class="text-[#6B6661] text-xs hover:text-white">Guarantee terms</a></li>
         </ul>
       </div>
     </div>
-    <div class="border-t border-[#ffffff1a] pt-6 flex items-center justify-between flex-wrap gap-4">
-      <span class="text-[#737373] text-xs">© 2026 Grey Matter Studio. All rights reserved.</span>
+    <div class="border-t border-[#F4F1EC1a] pt-6 flex items-center justify-between flex-wrap gap-4">
+      <span class="text-[#6B6661] text-xs">© 2026 Grey Matter Studio. All rights reserved.</span>
       <div class="flex gap-4">
-        <a href="https://www.youtube.com/@jackrobertsbiz" target="_blank" class="text-[#737373] text-xs hover:text-white">YouTube</a>
-        <a href="https://www.instagram.com/jackrobertsbiz/" target="_blank" class="text-[#737373] text-xs hover:text-white">Instagram</a>
-        <a href="https://uk.linkedin.com/in/jack-robertsbiz" target="_blank" class="text-[#737373] text-xs hover:text-white">LinkedIn</a>
+        <a href="https://www.youtube.com/@jackrobertsbiz" target="_blank" class="text-[#6B6661] text-xs hover:text-white">YouTube</a>
+        <a href="https://www.instagram.com/jackrobertsbiz/" target="_blank" class="text-[#6B6661] text-xs hover:text-white">Instagram</a>
+        <a href="https://uk.linkedin.com/in/jack-robertsbiz" target="_blank" class="text-[#6B6661] text-xs hover:text-white">LinkedIn</a>
       </div>
     </div>
   </div>
@@ -1271,7 +1263,7 @@ function loadYT(el, id) {
     var el = document.createElement('div');
     el.className = 'ot-node';
     el.innerHTML =
-      '<div class="ot-node-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + item.icon + '</svg></div>' +
+      '<div class="ot-node-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F4F1EC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + item.icon + '</svg></div>' +
       '<div class="ot-node-label">' + item.short + '</div>';
     el.addEventListener('click', function(e) { e.stopPropagation(); otSelect(i); });
     nodesEl.appendChild(el);
@@ -1281,15 +1273,15 @@ function loadYT(el, id) {
   function otSelect(idx) {
     if (otActive === idx) {
       otActive = -1; otRunning = true;
-      panelEl.innerHTML = '<p style="color:rgba(255,255,255,0.35);font-size:13px;text-align:center;line-height:1.7;">Select a phase to explore the YouTube Authority System</p>';
+      panelEl.innerHTML = '<p style="color:rgba(244,241,236,0.35);font-size:13px;text-align:center;line-height:1.7;">Select a phase to explore the YouTube Authority System</p>';
     } else {
       otActive = idx; otRunning = true;
       var d = data[idx];
       panelEl.innerHTML =
         '<div>' +
-        '<div style="font-size:11px;color:rgba(255,255,255,0.4);text-transform:uppercase;letter-spacing:.12em;margin-bottom:10px;">Phase ' + (idx+1) + ' of ' + data.length + '</div>' +
-        '<div style="font-size:17px;font-weight:700;color:white;margin-bottom:12px;line-height:1.3;">' + d.title + '</div>' +
-        '<p style="font-size:13px;color:rgba(255,255,255,0.75);line-height:1.75;">' + d.desc + '</p>' +
+        '<div style="font-size:11px;color:rgba(244,241,236,0.4);text-transform:uppercase;letter-spacing:.12em;margin-bottom:10px;">Phase ' + (idx+1) + ' of ' + data.length + '</div>' +
+        '<div style="font-size:17px;font-weight:700;color:#F4F1EC;margin-bottom:12px;line-height:1.3;">' + d.title + '</div>' +
+        '<p style="font-size:13px;color:rgba(244,241,236,0.75);line-height:1.75;">' + d.desc + '</p>' +
         '</div>';
     }
   }
@@ -1311,16 +1303,16 @@ function loadYT(el, id) {
       var lbl = el.querySelector('.ot-node-label');
       var svg = btn.querySelector('svg');
       if (isAct) {
-        btn.style.background = 'white'; btn.style.borderColor = 'white';
-        btn.style.boxShadow = '0 0 20px rgba(255,255,255,0.5)';
+        btn.style.background = '#F4F1EC'; btn.style.borderColor = '#F4F1EC';
+        btn.style.boxShadow = '0 0 20px rgba(244,241,236,0.5)';
         btn.style.transform = 'scale(1.5)';
-        svg.setAttribute('stroke','black');
-        lbl.style.color = 'white'; lbl.style.transform = 'scale(1.15)';
+        svg.setAttribute('stroke','#1A1A1A');
+        lbl.style.color = '#F4F1EC'; lbl.style.transform = 'scale(1.15)';
       } else {
-        btn.style.background = 'black'; btn.style.borderColor = 'rgba(255,255,255,0.4)';
+        btn.style.background = '#1A1A1A'; btn.style.borderColor = 'rgba(244,241,236,0.4)';
         btn.style.boxShadow = 'none'; btn.style.transform = 'scale(1)';
-        svg.setAttribute('stroke','white');
-        lbl.style.color = 'rgba(255,255,255,0.6)'; lbl.style.transform = 'scale(1)';
+        svg.setAttribute('stroke','#F4F1EC');
+        lbl.style.color = 'rgba(244,241,236,0.6)'; lbl.style.transform = 'scale(1)';
       }
     });
     requestAnimationFrame(frame);

@@ -12,49 +12,47 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { theme: { extend: { colors: { black: '#0a0a0a' } } } };
+    tailwind.config = { theme: { extend: { colors: { black: '#1A1A1A', white: '#F4F1EC' } } } };
   </script>
   <style>
     :root {
-      --color-black: #0a0a0a;
-      --color-white: #fff;
-      --color-dark: #0a0a0a;
-      --color-gray: #404040;
-      --color-light-gray: #e5e5e5;
-      --color-lighter-gray: #fafafa;
-      --color-medium-gray: #737373;
+      --color-black: #1A1A1A;
+      --color-white: #F4F1EC;
+      --color-dark: #1A1A1A;
+      --color-gray: #3A3734;
+      --color-light-gray: #DDD7CD;
+      --color-lighter-gray: #EDE9E2;
+      --color-medium-gray: #6B6661;
     }
     body {
       font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
       -webkit-font-smoothing: antialiased;
-      color: #0a0a0a;
-      background: #fff;
+      color: #1A1A1A;
+      background: #F4F1EC;
     }
     .gradient-multi {
-      background: linear-gradient(90deg, #4F46E5, #7C3AED, #DB2777, #F59E0B, #10B981);
+      background: #6B1F1F;
     }
     .gradient-text-rainbow {
-      background: linear-gradient(90deg, #4F46E5, #7C3AED, #DB2777, #F59E0B, #10B981);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+      color: #6B1F1F;
     }
+    .bg-black .gradient-text-rainbow { color: #C08A84; }
     .section-pad { padding: 80px 0; }
     @media (max-width: 767px) {
       .section-pad { padding: 48px 0; }
     }
-    .nav-link { color: #404040; font-size: 13px; }
-    .nav-link:hover { color: #7C3AED; }
+    .nav-link { color: #3A3734; font-size: 13px; }
+    .nav-link:hover { color: #6B1F1F; }
   </style>
 </head>
 <body>
 
 <!-- =========== NAVIGATION =========== -->
-<nav class="sticky top-0 z-50 bg-white border-b border-[#e5e5e5]">
+<nav class="sticky top-0 z-50 bg-white border-b border-[#DDD7CD]">
   <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-14">
     <div class="flex items-center gap-8">
       <a href="/" class="flex items-center gap-2.5">
-        <span class="font-bold text-sm tracking-tight text-black">Grey Matter Studio</span>
+        <img src="/Our%20branding/gms-logo-charcoal.png" alt="Grey Matter Studio" class="h-6 w-auto">
       </a>
       <div class="hidden md:flex items-center gap-6">
         <a href="/#case-studies" class="nav-link">Case Studies</a>
@@ -62,17 +60,17 @@
       </div>
     </div>
     <div class="flex items-center gap-3">
-      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-[#7C3AED] text-white text-sm px-4 py-2 rounded-full hover:bg-[#6D28D9]">Book a Call</a>
+      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-[#6B1F1F] text-white text-sm px-4 py-2 rounded-full hover:bg-[#561818]">Book a Call</a>
       <button id="mobile-menu-btn" class="md:hidden w-8 h-8 flex items-center justify-center" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
         <svg class="w-5 h-5 text-black" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
     </div>
   </div>
   <!-- Mobile menu -->
-  <div id="mobile-menu" class="hidden md:hidden border-t border-[#e5e5e5] bg-white px-6 pb-4 pt-2">
+  <div id="mobile-menu" class="hidden md:hidden border-t border-[#DDD7CD] bg-white px-6 pb-4 pt-2">
     <div class="flex flex-col gap-3">
-      <a href="/#case-studies" class="text-sm text-[#404040] py-1" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Case Studies</a>
-      <a href="/#our-work" class="text-sm text-[#404040] py-1" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Our Work</a>
+      <a href="/#case-studies" class="text-sm text-[#3A3734] py-1" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Case Studies</a>
+      <a href="/#our-work" class="text-sm text-[#3A3734] py-1" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Our Work</a>
     </div>
   </div>
 </nav>
@@ -80,14 +78,14 @@
 <!-- =========== GUARANTEE HEADER =========== -->
 <section class="bg-white pt-10 pb-4">
   <div class="max-w-3xl mx-auto px-6 text-center">
-    <div class="inline-flex items-center gap-2 bg-[#fafafa] border border-[#e5e5e5] rounded-full px-3 py-1 mb-5">
-      <span class="w-2 h-2 rounded-full bg-[#7C3AED]"></span>
-      <span class="text-xs text-[#404040]">Guarantee terms</span>
+    <div class="inline-flex items-center gap-2 bg-[#EDE9E2] border border-[#DDD7CD] rounded-full px-3 py-1 mb-5">
+      <span class="w-2 h-2 rounded-full bg-[#6B1F1F]"></span>
+      <span class="text-xs text-[#3A3734]">Guarantee terms</span>
     </div>
     <h1 class="text-3xl md:text-6xl font-bold leading-tight tracking-tight text-black mb-5">
-      The <span class="text-[#7C3AED]">$40K</span> guarantee
+      The <span class="text-[#6B1F1F]">$40K</span> guarantee
     </h1>
-    <p class="text-lg text-[#737373] max-w-3xl mx-auto">
+    <p class="text-lg text-[#6B6661] max-w-3xl mx-auto">
       If you qualify, we guarantee $40,000 in new sales from YouTube within 90 days of your first video going live. If you're not there by day 90, we keep producing your videos for free for up to 3 more months, or until you hit $40K, whichever comes first.
     </p>
   </div>
@@ -97,89 +95,89 @@
 <section class="bg-white section-pad" style="padding-top:48px;">
   <div class="max-w-3xl mx-auto px-6">
     <div class="space-y-4">
-      <div class="border border-[#e5e5e5] rounded-2xl p-6">
+      <div class="border border-[#DDD7CD] rounded-2xl p-6">
         <h2 class="font-semibold text-base text-black mb-3">Who qualifies</h2>
-        <ul class="space-y-2 text-sm text-[#737373] leading-relaxed">
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Your offer is $3,000 or more and has already sold.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Your average client is worth $10,000 or more in total, upfront plus recurring.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Your business averages at least $20,000 a month in revenue over the last 3 months.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>You close at least 1 in 5 of your sales calls or consultations.</li>
+        <ul class="space-y-2 text-sm text-[#6B6661] leading-relaxed">
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Your offer is $3,000 or more and has already sold.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Your average client is worth $10,000 or more in total, upfront plus recurring.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Your business averages at least $20,000 a month in revenue over the last 3 months.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>You close at least 1 in 5 of your sales calls or consultations.</li>
         </ul>
-        <p class="text-sm text-[#737373] leading-relaxed mt-3">We check these on the call using your Stripe or CRM, and confirm full eligibility before you sign. Online and in-person businesses both qualify, as long as sales can be tracked back to YouTube.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed mt-3">We check these on the call using your Stripe or CRM, and confirm full eligibility before you sign. Online and in-person businesses both qualify, as long as sales can be tracked back to YouTube.</p>
       </div>
 
-      <div class="border border-[#e5e5e5] rounded-2xl p-6">
+      <div class="border border-[#DDD7CD] rounded-2xl p-6">
         <h2 class="font-semibold text-base text-black mb-3">What counts towards the $40K</h2>
-        <ul class="space-y-2 text-sm text-[#737373] leading-relaxed">
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Cash collected from clients who came to you through YouTube, including every recurring payment from those clients up to the deadline.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Payments collected during the free months count too.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Refunds you give clients are taken off the total.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>We track it with a "Which video brought you here?" question on your booking form and a unique link in each video.</li>
+        <ul class="space-y-2 text-sm text-[#6B6661] leading-relaxed">
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Cash collected from clients who came to you through YouTube, including every recurring payment from those clients up to the deadline.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Payments collected during the free months count too.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Refunds you give clients are taken off the total.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>We track it with a "Which video brought you here?" question on your booking form and a unique link in each video.</li>
         </ul>
       </div>
 
-      <div class="border border-[#e5e5e5] rounded-2xl p-6">
+      <div class="border border-[#DDD7CD] rounded-2xl p-6">
         <h2 class="font-semibold text-base text-black mb-3">What you need to do</h2>
-        <ul class="space-y-2 text-sm text-[#737373] leading-relaxed">
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Film on schedule and approve scripts within the agreed time.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Let us publish every video.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Keep your offer and booking link live, and give us calendar and CRM access.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Close at least 20% of booked calls or consultations.</li>
-          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#7C3AED] flex-shrink-0 mt-2"></span>Keep your offer price at or above the level agreed on the call.</li>
+        <ul class="space-y-2 text-sm text-[#6B6661] leading-relaxed">
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Film on schedule and approve scripts within the agreed time.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Let us publish every video.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Keep your offer and booking link live, and give us calendar and CRM access.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Close at least 20% of booked calls or consultations.</li>
+          <li class="flex items-start gap-2"><span class="w-1 h-1 rounded-full bg-[#6B1F1F] flex-shrink-0 mt-2"></span>Keep your offer price at or above the level agreed on the call.</li>
         </ul>
       </div>
 
-      <div class="border border-[#e5e5e5] rounded-2xl p-6">
+      <div class="border border-[#DDD7CD] rounded-2xl p-6">
         <h2 class="font-semibold text-base text-black mb-3">When the guarantee no longer applies</h2>
-        <p class="text-sm text-[#737373] leading-relaxed">The guarantee ends if any of the points above are missed, or if you pause sales, stop taking new clients, or change your offer.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed">The guarantee ends if any of the points above are missed, or if you pause sales, stop taking new clients, or change your offer.</p>
       </div>
 
-      <div class="border border-[#e5e5e5] rounded-2xl p-6">
+      <div class="border border-[#DDD7CD] rounded-2xl p-6">
         <h2 class="font-semibold text-base text-black mb-3">After the guarantee</h2>
-        <p class="text-sm text-[#737373] leading-relaxed">You keep the channel, the videos, the funnel and the email sequences. You can carry on with us month to month or part ways.</p>
+        <p class="text-sm text-[#6B6661] leading-relaxed">You keep the channel, the videos, the funnel and the email sequences. You can carry on with us month to month or part ways.</p>
       </div>
     </div>
 
     <div class="flex flex-col items-center mt-10">
-      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-[#7C3AED] text-white px-10 py-5 rounded-full text-lg font-semibold hover:bg-[#6D28D9] shadow-sm">BOOK A CALL</a>
+      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-[#6B1F1F] text-white px-10 py-5 rounded-full text-lg font-semibold hover:bg-[#561818] shadow-sm">BOOK A CALL</a>
     </div>
   </div>
 </section>
 
 <!-- =========== FOOTER =========== -->
-<footer class="bg-[#0a0a0a] border-t border-[#ffffff1a] py-10">
+<footer class="bg-[#1A1A1A] border-t border-[#F4F1EC1a] py-10">
   <div class="max-w-5xl mx-auto px-6">
     <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
       <div class="col-span-2 md:col-span-1">
         <div class="flex items-center gap-2 mb-2">
-          <div class="font-bold text-white text-sm">Grey Matter Studio</div>
+          <img src="/Our%20branding/gms-logo-cream.png" alt="Grey Matter Studio" class="h-5 w-auto">
         </div>
-        <p class="text-[#525252] text-xs leading-relaxed">YouTube Authority Agency<br>100% Done For You</p>
+        <p class="text-[#8A8580] text-xs leading-relaxed">YouTube Authority Agency<br>100% Done For You</p>
       </div>
       <div>
-        <div class="text-[#ffffff9c] text-xs font-semibold uppercase tracking-wider mb-3">Navigation</div>
+        <div class="text-[#F4F1EC9c] text-xs font-semibold uppercase tracking-wider mb-3">Navigation</div>
         <ul class="space-y-2">
-          <li><a href="/#case-studies" class="text-[#737373] text-xs hover:text-white">Case Studies</a></li>
-          <li><a href="/#our-work" class="text-[#737373] text-xs hover:text-white">Our Work</a></li>
+          <li><a href="/#case-studies" class="text-[#6B6661] text-xs hover:text-white">Case Studies</a></li>
+          <li><a href="/#our-work" class="text-[#6B6661] text-xs hover:text-white">Our Work</a></li>
         </ul>
       </div>
       <div>
-        <div class="text-[#ffffff9c] text-xs font-semibold uppercase tracking-wider mb-3">Get Started</div>
+        <div class="text-[#F4F1EC9c] text-xs font-semibold uppercase tracking-wider mb-3">Get Started</div>
         <ul class="space-y-2">
-          <li><a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="text-[#737373] text-xs hover:text-white">Book a Strategy Call</a></li>
-          <li><a href="/#vsl" class="text-[#737373] text-xs hover:text-white">See How the System Works</a></li>
-          <li><a href="/#case-studies" class="text-[#737373] text-xs hover:text-white">Client Interviews</a></li>
-          <li><a href="/#our-work" class="text-[#737373] text-xs hover:text-white">See Our Work</a></li>
-          <li><a href="/guarantee" class="text-[#737373] text-xs hover:text-white">Guarantee terms</a></li>
+          <li><a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="text-[#6B6661] text-xs hover:text-white">Book a Strategy Call</a></li>
+          <li><a href="/#vsl" class="text-[#6B6661] text-xs hover:text-white">See How the System Works</a></li>
+          <li><a href="/#case-studies" class="text-[#6B6661] text-xs hover:text-white">Client Interviews</a></li>
+          <li><a href="/#our-work" class="text-[#6B6661] text-xs hover:text-white">See Our Work</a></li>
+          <li><a href="/guarantee" class="text-[#6B6661] text-xs hover:text-white">Guarantee terms</a></li>
         </ul>
       </div>
     </div>
-    <div class="border-t border-[#ffffff1a] pt-6 flex items-center justify-between flex-wrap gap-4">
-      <span class="text-[#737373] text-xs">© 2026 Grey Matter Studio. All rights reserved.</span>
+    <div class="border-t border-[#F4F1EC1a] pt-6 flex items-center justify-between flex-wrap gap-4">
+      <span class="text-[#6B6661] text-xs">© 2026 Grey Matter Studio. All rights reserved.</span>
       <div class="flex gap-4">
-        <a href="https://www.youtube.com/@jackrobertsbiz" target="_blank" class="text-[#737373] text-xs hover:text-white">YouTube</a>
-        <a href="https://www.instagram.com/jackrobertsbiz/" target="_blank" class="text-[#737373] text-xs hover:text-white">Instagram</a>
-        <a href="https://uk.linkedin.com/in/jack-robertsbiz" target="_blank" class="text-[#737373] text-xs hover:text-white">LinkedIn</a>
+        <a href="https://www.youtube.com/@jackrobertsbiz" target="_blank" class="text-[#6B6661] text-xs hover:text-white">YouTube</a>
+        <a href="https://www.instagram.com/jackrobertsbiz/" target="_blank" class="text-[#6B6661] text-xs hover:text-white">Instagram</a>
+        <a href="https://uk.linkedin.com/in/jack-robertsbiz" target="_blank" class="text-[#6B6661] text-xs hover:text-white">LinkedIn</a>
       </div>
     </div>
   </div>
