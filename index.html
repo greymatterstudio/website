@@ -397,18 +397,18 @@
 
 <!-- =========== NAVIGATION =========== -->
 <nav class="sticky top-0 z-50 bg-white border-b border-[#DDD7CD]">
-  <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-14">
+  <div class="max-w-6xl mx-auto px-4 md:px-6 flex items-center justify-between h-14">
     <div class="flex items-center gap-8">
       <a href="#" class="flex items-center gap-2.5">
-        <img src="/Our%20branding/gms-logo-charcoal.png" alt="Grey Matter Studio" class="h-6 w-auto">
+        <img src="/Our%20branding/gms-logo-charcoal.png" alt="Grey Matter Studio" class="h-4 min-[360px]:h-[18px] md:h-6 w-auto">
       </a>
       <div class="hidden md:flex items-center gap-6">
         <a href="#case-studies" class="nav-link">Case Studies</a>
         <a href="#our-work" class="nav-link">Our Work</a>
       </div>
     </div>
-    <div class="flex items-center gap-3">
-      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-[#6B1F1F] text-white text-sm px-4 py-2 rounded-full hover:bg-[#561818]">Book a Call</a>
+    <div class="flex items-center gap-2 md:gap-3">
+      <a href="https://link.greymatterstudio.co.uk/widget/booking/D2pkI9ejVYhPKlzswwO8" target="_blank" class="bg-[#6B1F1F] text-white text-xs md:text-sm px-3 py-1.5 md:px-4 md:py-2 rounded-full whitespace-nowrap hover:bg-[#561818]">Book a Call</a>
       <button id="mobile-menu-btn" class="md:hidden w-8 h-8 flex items-center justify-center" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
         <svg class="w-5 h-5 text-black" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
@@ -930,17 +930,17 @@
     <div class="text-center mb-12">
       <div class="text-xs text-[#6B6661] uppercase tracking-widest mb-3">Getting You On Camera</div>
       <h2 class="text-2xl md:text-4xl font-bold leading-tight mb-4">Filming holding you back? We'll sort it.</h2>
-      <p class="text-[#6B6661] max-w-lg mx-auto text-sm md:text-base">If you're happy filming yourself, you get our filming guide and best-practice walkthroughs, so your setup looks right from the first video.</p>
-      <p class="text-[#6B6661] max-w-lg mx-auto text-sm md:text-base mt-3">For some founders, filming is where everything stalls. Scripts are written, then three weeks go by because the camera never gets set up. If that's you, we can take it off your plate in one of two ways. We'll talk through which fits on the call.</p>
+      <p class="text-[#6B6661] max-w-lg mx-auto text-sm md:text-base">You get our filming SOPs and a gear list that tells you exactly what to buy, so your setup looks right from the first video. If anything's not working, we'll jump on a Zoom and sort it with you.</p>
+      <p class="text-[#6B6661] max-w-lg mx-auto text-sm md:text-base mt-3">No gear yet, or you just don't want the hassle? There are two other ways to do it, and we'll work out which fits on the call.</p>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
       <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl p-6 glow-card">
-        <h3 class="text-black font-semibold text-base mb-2">We send you the crew</h3>
-        <p class="text-[#6B6661] text-sm leading-relaxed">A videographer comes to your office and sets up camera, lighting, sound and framing. You sit down and talk, and we shoot a batch in one day.</p>
+        <h3 class="text-black font-semibold text-base mb-2">We send you the studio</h3>
+        <p class="text-[#6B6661] text-sm leading-relaxed">We ship a full kit to your door, already specced by us, so there's no guessing what to buy. Or if you'd rather buy it yourself, just work off our gear list. Either way, our SOPs show you how to set it up, and if anything looks off we'll get on a Zoom and do it together.</p>
       </div>
       <div class="bg-[#EDE9E2] border border-[#DDD7CD] rounded-2xl p-6 glow-card">
-        <h3 class="text-black font-semibold text-base mb-2">We send you the studio</h3>
-        <p class="text-[#6B6661] text-sm leading-relaxed">A full kit ships to your door, specced by us, so there is no guessing about what to buy. Pre-recorded walkthroughs show you exactly how to set it up, and if anything looks off we will get on a call and do it together. You keep our filming SOPs, so you learn to do it properly once and then you have got it.</p>
+        <h3 class="text-black font-semibold text-base mb-2">We send you a videographer</h3>
+        <p class="text-[#6B6661] text-sm leading-relaxed">We arrange a videographer to come to your office or doorstep. They set up the camera, lighting, sound and framing. You sit down and talk, and we shoot a batch in one day.</p>
       </div>
     </div>
     <p class="text-[#6B6661] max-w-lg mx-auto text-sm md:text-base mt-8">Some of your videos are screen recordings. Demos, walkthroughs, teardowns. We set the software up with you and show you how to record them, so those take about five minutes of camera time and can be done whenever suits you.</p>
@@ -1244,15 +1244,15 @@ function loadYT(el, id) {
       icon: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.07 9.81 19.79 19.79 0 0 1 1 1.18 2 2 0 0 1 2.96 1h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 21 16.92z"/>' },
     { title: 'Messaging Bible & Marketing Plan', short: 'Messaging & Plan', desc: 'Your voice, your ICP, and the pains and buying triggers your library is built to hit — mapped out before a single video is scripted. 12 strategic video ideas are presented on your onboarding call, you pick 4, with hooks and CTAs written word-for-word.', energy: 70,
       icon: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>' },
-    { title: 'Scripting', short: 'Scripting', desc: 'Every script breaks down into hook, body and call-to-action, mapped against your Messaging Bible so it sounds like you — not a copywriter or ChatGPT. You show up, read, and record.', energy: 60,
+    { title: 'Title, Thumbnail & Script', short: 'Scripting', desc: 'Every video starts with the click. We lock in the title and thumbnail concept first, then write the script to deliver on it: hook, body and call-to-action, mapped against your Messaging Bible so it sounds like you — not a copywriter or ChatGPT. You show up, read, and record.', energy: 60,
       icon: '<path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>' },
     { title: 'Screen-Share Docs & Decks', short: 'Docs & Decks', desc: 'Some videos need a walkthrough, a slide or a visual breakdown to land the point. We design and build whatever the script calls for, so production never stalls waiting on you.', energy: 50,
       icon: '<rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>' },
-    { title: 'Filming', short: 'Filming', desc: 'The part most agencies leave to you. Either a videographer comes to your office and sets up everything, or a full studio kit ships to your door with pre-recorded walkthroughs and a call if you get stuck. Two hours a month, and you keep our filming SOPs.', energy: 45,
+    { title: 'Filming', short: 'Filming', desc: 'You find two hours a month, and we make filming easy. You get our filming SOPs and a gear list, and we\'ll jump on a Zoom if anything\'s not working. No gear yet? We ship you a full studio kit, you buy it yourself from our list, or we arrange a videographer to come to your office or doorstep.', energy: 45,
       icon: '<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="4"/>' },
-    { title: 'Editing & Thumbnails', short: 'Editing', desc: 'A full retention edit, colour grade and sound design, plus a thumbnail built to earn the click — matched to your brand, never a generic template.', energy: 40,
+    { title: 'Editing & Thumbnails', short: 'Editing', desc: 'A full retention edit, colour grade and sound design, plus the thumbnail designed from the concept we locked in at the script stage — matched to your brand, never a generic template.', energy: 40,
       icon: '<path d="m22 8-6 4 6 4V8z"/><rect width="14" height="12" x="2" y="6" rx="2" ry="2"/>' },
-    { title: 'SEO & Packaging', short: 'SEO & Packaging', desc: 'Titles, descriptions and tags built so the right buyers find you when they search — not just whoever the algorithm happens to suggest. Packaging is engineered, never an afterthought.', energy: 30,
+    { title: 'SEO & Packaging', short: 'SEO & Packaging', desc: 'Descriptions, tags and keywords built so the right buyers find you when they search — not just whoever the algorithm happens to suggest. Packaging is engineered, never an afterthought.', energy: 30,
       icon: '<circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>' },
     { title: 'Tracking & Accountability', short: 'Accountability', desc: 'A live dashboard on what\'s converting, plus scheduled check-ins with your team to keep filming on track — so momentum doesn\'t quietly stall by month three.', energy: 20,
       icon: '<polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>' }
